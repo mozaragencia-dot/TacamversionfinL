@@ -1,7 +1,24 @@
 {
     "clients": [
         {
-            "id": "66d3fd2f-0e34-4b96-bb1c-d4b59d47abcb",
+            "id": "da68a5d7-059c-47f0-8707-e87676d3187e",
+            "name": "mauro3",
+            "rut": "17.015.135-6",
+            "phone": "+56937491899",
+            "email": "mauricio@mozar.cl",
+            "address": "qwfwf",
+            "inPrison": false,
+            "prisonModule": "",
+            "imputadoStatus": "no_imputado",
+            "imputadoModule": "",
+            "representative": null,
+            "assignedTo": "",
+            "createdByLawyer": "",
+            "createdAt": "2026-04-23T16:07:00.127Z",
+            "updatedAt": "2026-04-23T16:07:00.127Z"
+        },
+        {
+            "id": "6bf878fc-89f4-42d4-8ac0-80171d3deaaf",
             "name": "CARLOS ANGULO CARABALÍ",
             "rut": "28.464.515-4",
             "phone": "",
@@ -19,11 +36,11 @@
                 "address": "",
                 "represents": "CARLOS ANGULO CARABALÍ"
             },
-            "createdAt": "2026-04-23T00:17:57.806Z",
-            "updatedAt": "2026-04-23T00:40:55.954Z"
+            "createdAt": "2026-04-20T21:24:35.187Z",
+            "updatedAt": "2026-04-23T16:02:12.914Z"
         },
         {
-            "id": "e2faff14-ed4f-4d72-9ce3-a4167593bed2",
+            "id": "da24ada2-330f-4fa1-b54b-caa966da309e",
             "name": "MARÍA JOSÉ HERNÁNDEZ GUERRERO",
             "rut": "19.966.967-2",
             "phone": "",
@@ -41,11 +58,11 @@
                 "address": "",
                 "represents": "MARÍA JOSÉ HERNÁNDEZ GUERRERO"
             },
-            "createdAt": "2026-04-23T00:17:57.806Z",
-            "updatedAt": "2026-04-23T00:40:55.954Z"
+            "createdAt": "2026-04-20T21:24:35.187Z",
+            "updatedAt": "2026-04-23T16:02:12.914Z"
         },
         {
-            "id": "60d523f2-fc0a-44be-bd15-1193ee029fb7",
+            "id": "328c54eb-4cb0-443d-8908-b675a26f7021",
             "name": "FREINY JOSE PARRA CHAVEZ",
             "rut": "",
             "phone": "",
@@ -63,11 +80,11 @@
                 "address": "",
                 "represents": "FREINY JOSE PARRA CHAVEZ"
             },
-            "createdAt": "2026-04-23T00:17:57.806Z",
-            "updatedAt": "2026-04-23T00:40:55.954Z"
+            "createdAt": "2026-04-20T21:24:35.187Z",
+            "updatedAt": "2026-04-23T16:02:12.914Z"
         },
         {
-            "id": "ed51cc5f-2139-4a30-8277-6f55488cdcc2",
+            "id": "03902041-1df8-4463-89d5-63e1813611db",
             "name": "JOSUE DANIEL HERNÁNDEZ LÓPEZ",
             "rut": "",
             "phone": "",
@@ -85,11 +102,11 @@
                 "address": "",
                 "represents": "JOSUE DANIEL HERNÁNDEZ LÓPEZ"
             },
-            "createdAt": "2026-04-23T00:17:57.806Z",
-            "updatedAt": "2026-04-23T00:40:55.954Z"
+            "createdAt": "2026-04-20T21:24:35.187Z",
+            "updatedAt": "2026-04-23T16:02:12.914Z"
         },
         {
-            "id": "e77bac8c-caa6-4248-9150-6e169b36bcab",
+            "id": "b5cc1092-a36b-44f2-8a3c-c6e4715fd85d",
             "name": "MARIA COROMOTO GUTIERREZ",
             "rut": "21.790.563-K",
             "phone": "",
@@ -107,11 +124,11 @@
                 "address": "",
                 "represents": "MARIA COROMOTO GUTIERREZ"
             },
-            "createdAt": "2026-04-23T00:17:57.806Z",
-            "updatedAt": "2026-04-23T00:40:55.954Z"
+            "createdAt": "2026-04-20T21:24:35.187Z",
+            "updatedAt": "2026-04-23T16:02:12.914Z"
         },
         {
-            "id": "31516bbd-4e28-4de6-b73e-a67008a572f3",
+            "id": "bf8c7e90-ecc2-42c4-a4e7-fe2f873bb793",
             "name": "MIGUEL CHAVEZ VALENCIA",
             "rut": "24.207.593-5",
             "phone": "",
@@ -129,11 +146,11 @@
                 "address": "",
                 "represents": "MIGUEL CHAVEZ VALENCIA"
             },
-            "createdAt": "2026-04-23T00:17:57.806Z",
-            "updatedAt": "2026-04-23T00:40:55.954Z"
+            "createdAt": "2026-04-20T21:24:35.187Z",
+            "updatedAt": "2026-04-23T16:02:12.914Z"
         },
         {
-            "id": "36cc9089-2c8c-42ef-bf75-37644087edcf",
+            "id": "a9aa3bf6-89dd-456f-bead-de9210dba0c0",
             "name": "ARNOL JOSE JARAMILLO GAITAN",
             "rut": "23.939.734-9",
             "phone": "",
@@ -151,11 +168,11 @@
                 "address": "",
                 "represents": "ARNOL JOSE JARAMILLO GAITAN"
             },
-            "createdAt": "2026-04-23T00:17:57.806Z",
-            "updatedAt": "2026-04-23T00:40:55.954Z"
+            "createdAt": "2026-04-20T21:24:35.187Z",
+            "updatedAt": "2026-04-23T16:02:12.914Z"
         },
         {
-            "id": "3e96e27e-8fb0-4afa-b778-36ceaeeb80a1",
+            "id": "a3c2f487-5b42-4415-ab39-4d6c87944dfa",
             "name": "JHONSON CAÑAR URBANO",
             "rut": "25.378.621-3",
             "phone": "",
@@ -173,11 +190,11 @@
                 "address": "",
                 "represents": "JHONSON CAÑAR URBANO"
             },
-            "createdAt": "2026-04-23T00:17:57.806Z",
-            "updatedAt": "2026-04-23T00:40:55.954Z"
+            "createdAt": "2026-04-20T21:24:35.187Z",
+            "updatedAt": "2026-04-23T16:02:12.914Z"
         },
         {
-            "id": "a2cc5ea6-458d-49f0-b467-12e616dcf3a8",
+            "id": "0ecc89d8-b9a9-490f-802e-ce60dca3a588",
             "name": "JEIMY VERONICA ALISTE GALLEGOS",
             "rut": "19.104.070-8",
             "phone": "",
@@ -195,11 +212,11 @@
                 "address": "",
                 "represents": "JEIMY VERONICA ALISTE GALLEGOS"
             },
-            "createdAt": "2026-04-23T00:17:57.806Z",
-            "updatedAt": "2026-04-23T00:40:55.954Z"
+            "createdAt": "2026-04-20T21:24:35.187Z",
+            "updatedAt": "2026-04-23T16:02:12.914Z"
         },
         {
-            "id": "5dd4878e-9494-4936-ab82-200c8cf257cf",
+            "id": "c503631d-a00f-44af-b761-bf0dab841bc4",
             "name": "ROBERT ALEXANDER LINARES",
             "rut": "14.887.560-K",
             "phone": "",
@@ -217,11 +234,11 @@
                 "address": "",
                 "represents": "ROBERT ALEXANDER LINARES"
             },
-            "createdAt": "2026-04-23T00:17:57.806Z",
-            "updatedAt": "2026-04-23T00:40:55.954Z"
+            "createdAt": "2026-04-20T21:24:35.187Z",
+            "updatedAt": "2026-04-23T16:02:12.914Z"
         },
         {
-            "id": "506a8166-560d-4b31-b07a-5bba08b55d0f",
+            "id": "f68e172a-30f3-4db5-95a4-e81caa27a29e",
             "name": "JONATHAN PARRA MARQUEZ",
             "rut": "",
             "phone": "",
@@ -239,11 +256,11 @@
                 "address": "",
                 "represents": "JONATHAN PARRA MARQUEZ"
             },
-            "createdAt": "2026-04-23T00:17:57.806Z",
-            "updatedAt": "2026-04-23T00:40:55.954Z"
+            "createdAt": "2026-04-20T21:24:35.187Z",
+            "updatedAt": "2026-04-23T16:02:12.914Z"
         },
         {
-            "id": "c3d5098e-0dff-4fce-b592-30560abd1d8e",
+            "id": "57b01ec9-bbfd-4dcc-a460-14fcf758e4de",
             "name": "MILTON GUERRA RAMÍREZ",
             "rut": "28.483.256-6",
             "phone": "",
@@ -261,11 +278,11 @@
                 "address": "",
                 "represents": "MILTON GUERRA RAMÍREZ"
             },
-            "createdAt": "2026-04-23T00:17:57.806Z",
-            "updatedAt": "2026-04-23T00:40:55.954Z"
+            "createdAt": "2026-04-20T21:24:35.187Z",
+            "updatedAt": "2026-04-23T16:02:12.914Z"
         },
         {
-            "id": "1c779142-8333-47dc-b49e-1961378d57d9",
+            "id": "85ff1695-14ae-4c65-9210-39304ff1b00e",
             "name": "DYLAN DIAZ DIAZ",
             "rut": "20.905.366-7",
             "phone": "",
@@ -283,11 +300,11 @@
                 "address": "",
                 "represents": "DYLAN DIAZ DIAZ"
             },
-            "createdAt": "2026-04-23T00:17:57.806Z",
-            "updatedAt": "2026-04-23T00:40:55.954Z"
+            "createdAt": "2026-04-20T21:24:35.187Z",
+            "updatedAt": "2026-04-23T16:02:12.914Z"
         },
         {
-            "id": "4811d572-41a3-455a-84c6-31779e656811",
+            "id": "00c864d9-489b-4f3c-b3df-12f31fe57ae5",
             "name": "ALEJANDRO IGNACIO SANHUEZA PANTA",
             "rut": "21.937.839-4",
             "phone": "",
@@ -305,11 +322,11 @@
                 "address": "",
                 "represents": "ALEJANDRO IGNACIO SANHUEZA PANTA"
             },
-            "createdAt": "2026-04-23T00:17:57.806Z",
-            "updatedAt": "2026-04-23T00:40:55.954Z"
+            "createdAt": "2026-04-20T21:24:35.187Z",
+            "updatedAt": "2026-04-23T16:02:12.914Z"
         },
         {
-            "id": "eb7849b1-2966-442c-8bab-d413351be054",
+            "id": "f774cdd4-2d88-473c-88c6-a7f95ce59037",
             "name": "WILSON ARGENIS MALDONADO SALAS",
             "rut": "14.953.103-3",
             "phone": "",
@@ -327,11 +344,11 @@
                 "address": "",
                 "represents": "WILSON ARGENIS MALDONADO SALAS"
             },
-            "createdAt": "2026-04-23T00:17:57.806Z",
-            "updatedAt": "2026-04-23T00:40:55.954Z"
+            "createdAt": "2026-04-20T21:24:35.187Z",
+            "updatedAt": "2026-04-23T16:02:12.914Z"
         },
         {
-            "id": "d7d546cb-e53c-4155-a1fd-2fd00514727b",
+            "id": "2c26122c-7535-4c13-843f-fa15052d3d12",
             "name": "KARINA VALVERDE CAICEDO",
             "rut": "28.274.082-6",
             "phone": "",
@@ -349,11 +366,11 @@
                 "address": "",
                 "represents": "KARINA VALVERDE CAICEDO"
             },
-            "createdAt": "2026-04-23T00:17:57.806Z",
-            "updatedAt": "2026-04-23T00:40:55.954Z"
+            "createdAt": "2026-04-20T21:24:35.187Z",
+            "updatedAt": "2026-04-23T16:02:12.914Z"
         },
         {
-            "id": "a981e163-4bd7-4555-a931-a649f3dac6f8",
+            "id": "b8e3780a-57a2-4860-84d5-36cc178bbbb6",
             "name": "DAYRON RENTERIA HURTADO",
             "rut": "",
             "phone": "",
@@ -371,11 +388,11 @@
                 "address": "",
                 "represents": "DAYRON RENTERIA HURTADO"
             },
-            "createdAt": "2026-04-23T00:17:57.806Z",
-            "updatedAt": "2026-04-23T00:40:55.954Z"
+            "createdAt": "2026-04-20T21:24:35.187Z",
+            "updatedAt": "2026-04-23T16:02:12.914Z"
         },
         {
-            "id": "dcdbb374-bb8d-48f0-a6f8-627a01466345",
+            "id": "9fda964b-2f73-4182-bea7-c11f75e5a5f9",
             "name": "SALOME DAVME CARRASCO",
             "rut": "",
             "phone": "",
@@ -393,11 +410,11 @@
                 "address": "",
                 "represents": "SALOME DAVME CARRASCO"
             },
-            "createdAt": "2026-04-23T00:17:57.806Z",
-            "updatedAt": "2026-04-23T00:40:55.954Z"
+            "createdAt": "2026-04-20T21:24:35.187Z",
+            "updatedAt": "2026-04-23T16:02:12.914Z"
         },
         {
-            "id": "ec97fe45-f41d-46ca-9f4a-ee2237be40de",
+            "id": "bad301ac-be95-48b1-a1cc-c401bf29b449",
             "name": "BAYRON ALEXANDER OYARCE LEAL",
             "rut": "20.545.290-7",
             "phone": "",
@@ -415,11 +432,11 @@
                 "address": "",
                 "represents": "BAYRON ALEXANDER OYARCE LEAL"
             },
-            "createdAt": "2026-04-23T00:17:57.806Z",
-            "updatedAt": "2026-04-23T00:40:55.954Z"
+            "createdAt": "2026-04-20T21:24:35.187Z",
+            "updatedAt": "2026-04-23T16:02:12.914Z"
         },
         {
-            "id": "ec4f2f5c-0727-41ad-9f60-385d5efeecc5",
+            "id": "c933d8df-6880-4083-85de-4a7c6ee99f08",
             "name": "JERITZON ALFREDO PEREZ MOLINA",
             "rut": "",
             "phone": "",
@@ -437,11 +454,11 @@
                 "address": "",
                 "represents": "JERITZON ALFREDO PEREZ MOLINA"
             },
-            "createdAt": "2026-04-23T00:17:57.806Z",
-            "updatedAt": "2026-04-23T00:40:55.954Z"
+            "createdAt": "2026-04-20T21:24:35.187Z",
+            "updatedAt": "2026-04-23T16:02:12.914Z"
         },
         {
-            "id": "cd2266a1-94ea-4b33-82a1-e4957bc8d2dd",
+            "id": "cf397e9b-e2d0-4af2-9f7b-cdf6835612db",
             "name": "NICOLAS ANDRES DIAZ GUERRERO",
             "rut": "21.090.473-0",
             "phone": "",
@@ -459,11 +476,11 @@
                 "address": "",
                 "represents": "NICOLAS ANDRES DIAZ GUERRERO"
             },
-            "createdAt": "2026-04-23T00:17:57.806Z",
-            "updatedAt": "2026-04-23T00:40:55.954Z"
+            "createdAt": "2026-04-20T21:24:35.187Z",
+            "updatedAt": "2026-04-23T16:02:12.914Z"
         },
         {
-            "id": "f37f3b49-54fc-432a-9be2-2ff2242c4252",
+            "id": "c4bd9f4a-d0e6-4aa7-8f2f-19f495e0a04c",
             "name": "ANGELY PAOLA SALAZAR GUERRERO",
             "rut": "16.438.072-6",
             "phone": "",
@@ -481,11 +498,11 @@
                 "address": "",
                 "represents": "ANGELY PAOLA SALAZAR GUERRERO"
             },
-            "createdAt": "2026-04-23T00:17:57.806Z",
-            "updatedAt": "2026-04-23T00:40:55.954Z"
+            "createdAt": "2026-04-20T21:24:35.187Z",
+            "updatedAt": "2026-04-23T16:02:12.914Z"
         },
         {
-            "id": "c3a329b7-e028-4c68-b7ac-9f0abd2405b6",
+            "id": "27f37b39-93a2-404b-9ade-35f8905d19aa",
             "name": "RAUL DODDIS PERALTA",
             "rut": "",
             "phone": "",
@@ -503,11 +520,11 @@
                 "address": "",
                 "represents": "RAUL DODDIS PERALTA"
             },
-            "createdAt": "2026-04-23T00:17:57.806Z",
-            "updatedAt": "2026-04-23T00:40:55.954Z"
+            "createdAt": "2026-04-20T21:24:35.187Z",
+            "updatedAt": "2026-04-23T16:02:12.914Z"
         },
         {
-            "id": "5a45fca5-9621-431d-b89c-7506f81e601d",
+            "id": "6e9ee085-0a2d-4ac8-893f-3cbf6761a5e7",
             "name": "RAFAEL ANGEL MACHADO NARANJO",
             "rut": "28.219.948-3",
             "phone": "",
@@ -525,11 +542,11 @@
                 "address": "",
                 "represents": "RAFAEL ANGEL MACHADO NARANJO"
             },
-            "createdAt": "2026-04-23T00:17:57.806Z",
-            "updatedAt": "2026-04-23T00:40:55.954Z"
+            "createdAt": "2026-04-20T21:24:35.187Z",
+            "updatedAt": "2026-04-23T16:02:12.914Z"
         },
         {
-            "id": "144db6d7-e896-4040-b444-4ad8c108ac56",
+            "id": "5cb5c952-4189-4dc9-b18d-f6f38bb9e00e",
             "name": "YEFERSON STIVEN CHACON VILLALOBOS",
             "rut": "",
             "phone": "",
@@ -547,11 +564,11 @@
                 "address": "",
                 "represents": "YEFERSON STIVEN CHACON VILLALOBOS"
             },
-            "createdAt": "2026-04-23T00:17:57.806Z",
-            "updatedAt": "2026-04-23T00:40:55.954Z"
+            "createdAt": "2026-04-20T21:24:35.187Z",
+            "updatedAt": "2026-04-23T16:02:12.914Z"
         },
         {
-            "id": "6e9b2813-af8b-499f-b10e-716a116d786b",
+            "id": "08ee0ac9-b89b-4b1f-ae00-3fb3c7ba3f77",
             "name": "SCARLETT LISET CAUTÍN PERES",
             "rut": "",
             "phone": "",
@@ -569,11 +586,11 @@
                 "address": "",
                 "represents": "SCARLETT LISET CAUTÍN PERES"
             },
-            "createdAt": "2026-04-23T00:17:57.806Z",
-            "updatedAt": "2026-04-23T00:40:55.954Z"
+            "createdAt": "2026-04-20T21:24:35.187Z",
+            "updatedAt": "2026-04-23T16:02:12.914Z"
         },
         {
-            "id": "9880fab5-487f-42ec-aab4-4672057e10bd",
+            "id": "78f7ad2a-c5b2-4963-a7c6-f360a7bccf23",
             "name": "ALVARO GIMENEZ GONZALEZ",
             "rut": "21.201.806-6",
             "phone": "",
@@ -591,11 +608,11 @@
                 "address": "",
                 "represents": "ALVARO GIMENEZ GONZALEZ"
             },
-            "createdAt": "2026-04-23T00:17:57.806Z",
-            "updatedAt": "2026-04-23T00:40:55.954Z"
+            "createdAt": "2026-04-20T21:24:35.187Z",
+            "updatedAt": "2026-04-23T16:02:12.914Z"
         },
         {
-            "id": "bea08fb9-54f4-4fea-8982-1c917aa0a515",
+            "id": "b38223be-e73f-4a82-a1ee-a499d06ab283",
             "name": "MIGUEL AVENDAÑO MALDONADO",
             "rut": "19.397.642-5",
             "phone": "",
@@ -613,11 +630,11 @@
                 "address": "",
                 "represents": "MIGUEL AVENDAÑO MALDONADO"
             },
-            "createdAt": "2026-04-23T00:17:57.806Z",
-            "updatedAt": "2026-04-23T00:40:55.954Z"
+            "createdAt": "2026-04-20T21:24:35.187Z",
+            "updatedAt": "2026-04-23T16:02:12.914Z"
         },
         {
-            "id": "a0bc4871-ca01-460e-8d99-42067e40387d",
+            "id": "43d78a0b-63fa-48ae-aaa6-19bcc0ade2cb",
             "name": "KATHERINE DAYANA RAMIREZ QUINTERO",
             "rut": "",
             "phone": "",
@@ -635,11 +652,11 @@
                 "address": "",
                 "represents": "KATHERINE DAYANA RAMIREZ QUINTERO"
             },
-            "createdAt": "2026-04-23T00:17:57.806Z",
-            "updatedAt": "2026-04-23T00:40:55.954Z"
+            "createdAt": "2026-04-20T21:24:35.187Z",
+            "updatedAt": "2026-04-23T16:02:12.914Z"
         },
         {
-            "id": "0a749204-ffab-4aef-adb6-d1a70c672f1f",
+            "id": "5464f581-fd72-4ae2-9988-005fbc3651e1",
             "name": "EVELIN ANDREA GALLOSO NAVARRO",
             "rut": "14.106.430-6",
             "phone": "",
@@ -657,11 +674,11 @@
                 "address": "",
                 "represents": "EVELIN ANDREA GALLOSO NAVARRO"
             },
-            "createdAt": "2026-04-23T00:17:57.806Z",
-            "updatedAt": "2026-04-23T00:40:55.954Z"
+            "createdAt": "2026-04-20T21:24:35.187Z",
+            "updatedAt": "2026-04-23T16:02:12.914Z"
         },
         {
-            "id": "4ddf40a8-ccc5-43cf-9b0f-2b0eda9d86e7",
+            "id": "70f28cea-7db4-4873-9834-644c065410d6",
             "name": "CARMEN MARISCAL CLAROS",
             "rut": "",
             "phone": "",
@@ -679,11 +696,11 @@
                 "address": "",
                 "represents": "CARMEN MARISCAL CLAROS"
             },
-            "createdAt": "2026-04-23T00:17:57.806Z",
-            "updatedAt": "2026-04-23T00:40:55.954Z"
+            "createdAt": "2026-04-20T21:24:35.187Z",
+            "updatedAt": "2026-04-23T16:02:12.914Z"
         },
         {
-            "id": "b2701f8a-8250-4040-bd1a-bc9ab26fdefb",
+            "id": "1abb80db-07f0-484c-a53a-2c78782fcb39",
             "name": "CRISTIAN FERNANDO LOPEZ MAYO",
             "rut": "26.050081-3",
             "phone": "",
@@ -701,11 +718,11 @@
                 "address": "",
                 "represents": "CRISTIAN FERNANDO LOPEZ MAYO"
             },
-            "createdAt": "2026-04-23T00:17:57.806Z",
-            "updatedAt": "2026-04-23T00:40:55.954Z"
+            "createdAt": "2026-04-20T21:24:35.187Z",
+            "updatedAt": "2026-04-23T16:02:12.914Z"
         },
         {
-            "id": "36aead81-c856-465e-ba7a-fce8f0157eeb",
+            "id": "ff4b5422-0acc-4431-b40c-176c22f6ad35",
             "name": "ESTHER RAMOS CRUZ",
             "rut": "27.543.353-5",
             "phone": "",
@@ -723,11 +740,11 @@
                 "address": "",
                 "represents": "ESTHER RAMOS CRUZ"
             },
-            "createdAt": "2026-04-23T00:17:57.806Z",
-            "updatedAt": "2026-04-23T00:40:55.954Z"
+            "createdAt": "2026-04-20T21:24:35.187Z",
+            "updatedAt": "2026-04-23T16:02:12.914Z"
         },
         {
-            "id": "2cb2298a-f4fb-45e1-9182-1bd1168f0dc6",
+            "id": "e43e4177-5e94-4f17-889e-a74ddb4e6f28",
             "name": "NIBALDO ROJAS CASTILLO",
             "rut": "",
             "phone": "",
@@ -745,11 +762,11 @@
                 "address": "",
                 "represents": "NIBALDO ROJAS CASTILLO"
             },
-            "createdAt": "2026-04-23T00:17:57.806Z",
-            "updatedAt": "2026-04-23T00:40:55.954Z"
+            "createdAt": "2026-04-20T21:24:35.187Z",
+            "updatedAt": "2026-04-23T16:02:12.914Z"
         },
         {
-            "id": "99fde6c9-4b0d-44f6-b618-798f9661db8c",
+            "id": "51b10980-41a2-44a9-a2fb-42e7a3d44788",
             "name": "CRISTIAN ALEJANDRO CARDONA CHICAIZA",
             "rut": "",
             "phone": "",
@@ -767,11 +784,11 @@
                 "address": "",
                 "represents": "CRISTIAN ALEJANDRO CARDONA CHICAIZA"
             },
-            "createdAt": "2026-04-23T00:17:57.806Z",
-            "updatedAt": "2026-04-23T00:40:55.954Z"
+            "createdAt": "2026-04-20T21:24:35.187Z",
+            "updatedAt": "2026-04-23T16:02:12.914Z"
         },
         {
-            "id": "5ee9d3cf-cf9d-4bdc-a5e4-6ff7c1f63801",
+            "id": "b8c9f637-72c1-410f-bcfc-c6cc2dcef163",
             "name": "BORIS WILSON JIMENEZ DONOSO",
             "rut": "69.479.08-1",
             "phone": "",
@@ -789,11 +806,11 @@
                 "address": "",
                 "represents": "BORIS WILSON JIMENEZ DONOSO"
             },
-            "createdAt": "2026-04-23T00:17:57.806Z",
-            "updatedAt": "2026-04-23T00:40:55.954Z"
+            "createdAt": "2026-04-20T21:24:35.187Z",
+            "updatedAt": "2026-04-23T16:02:12.914Z"
         },
         {
-            "id": "98af077b-69ae-4998-840f-95d5fdc69a16",
+            "id": "608f7014-37d5-456f-be5c-90a84ac434e2",
             "name": "MARCOS RONALDO CONTRERAS CARRILLO",
             "rut": "22697616",
             "phone": "",
@@ -811,11 +828,11 @@
                 "address": "",
                 "represents": "MARCOS RONALDO CONTRERAS CARRILLO"
             },
-            "createdAt": "2026-04-23T00:17:57.806Z",
-            "updatedAt": "2026-04-23T00:40:55.954Z"
+            "createdAt": "2026-04-20T21:24:35.187Z",
+            "updatedAt": "2026-04-23T16:02:12.914Z"
         },
         {
-            "id": "5de6b7d5-badf-4c31-b309-9ba2378ea004",
+            "id": "7149098c-73c7-42c6-bec9-416a4d8747f1",
             "name": "MAO FRANCISCO RODRÍGUEZ VALVERDE",
             "rut": "25.040.854-4",
             "phone": "",
@@ -833,11 +850,11 @@
                 "address": "",
                 "represents": "MAO FRANCISCO RODRÍGUEZ VALVERDE"
             },
-            "createdAt": "2026-04-23T00:17:57.806Z",
-            "updatedAt": "2026-04-23T00:40:55.954Z"
+            "createdAt": "2026-04-20T21:24:35.187Z",
+            "updatedAt": "2026-04-23T16:02:12.914Z"
         },
         {
-            "id": "e3f8ddea-f353-4ed1-89e1-24ff40ea576c",
+            "id": "cdc26a71-e099-4dff-a797-878d384db835",
             "name": "HUGO VICENCIO PEÑA",
             "rut": "18.790.211-8",
             "phone": "",
@@ -855,11 +872,11 @@
                 "address": "",
                 "represents": "HUGO VICENCIO PEÑA"
             },
-            "createdAt": "2026-04-23T00:17:57.806Z",
-            "updatedAt": "2026-04-23T00:40:55.954Z"
+            "createdAt": "2026-04-20T21:24:35.187Z",
+            "updatedAt": "2026-04-23T16:02:12.914Z"
         },
         {
-            "id": "84f7165c-5b4b-4cf3-959f-713615e3a68b",
+            "id": "5b1a0654-c5b0-4c47-aa3b-8c9271463b3a",
             "name": "SEBASTIAN IGNACIO AGUIRRE PIÑONES",
             "rut": "21.028.523-7",
             "phone": "",
@@ -877,42 +894,8 @@
                 "address": "",
                 "represents": "SEBASTIAN IGNACIO AGUIRRE PIÑONES"
             },
-            "createdAt": "2026-04-23T00:17:57.806Z",
-            "updatedAt": "2026-04-23T00:40:55.954Z"
-        },
-        {
-            "id": "4daf4e7d-dfed-4a0f-a48a-ba40f23d3f1b",
-            "name": "mauro1",
-            "rut": "",
-            "phone": "",
-            "email": "mauricio@mozar.cl",
-            "address": "dqwomqowf",
-            "inPrison": false,
-            "prisonModule": "e21e1",
-            "imputadoStatus": "no_imputado",
-            "imputadoModule": "e21e1",
-            "representative": null,
-            "assignedTo": "KSERRANOKSERRANO",
-            "createdByLawyer": "KSERRANOKSERRANO",
-            "createdAt": "2026-04-22T21:28:47.154Z",
-            "updatedAt": "2026-04-22T22:13:22.630Z"
-        },
-        {
-            "id": "55ad237f-d9f8-4e42-bdd2-3c818d11b11c",
-            "name": "mauricio",
-            "rut": "12.121.212-1",
-            "phone": "+56937491899",
-            "email": "mauricio@mozar.cl",
-            "address": "safsafa",
-            "inPrison": false,
-            "prisonModule": "",
-            "imputadoStatus": "no_imputado",
-            "imputadoModule": "",
-            "representative": null,
-            "assignedTo": "STAPIA",
-            "createdByLawyer": "STAPIA",
-            "createdAt": "2026-04-22T21:00:20.405Z",
-            "updatedAt": "2026-04-22T21:00:20.405Z"
+            "createdAt": "2026-04-20T21:24:35.187Z",
+            "updatedAt": "2026-04-23T16:02:12.914Z"
         },
         {
             "id": "55db6f1c-b1ac-4b1d-bb7b-530d7b942605",
@@ -934,33 +917,24 @@
                 "represents": "Richard"
             },
             "createdAt": "2026-04-14T16:57:14.044Z",
-            "updatedAt": "2026-04-22T21:00:20.406Z"
+            "updatedAt": "2026-04-20T21:33:03.764Z"
         },
         {
             "id": "4a09d4ad-5f1d-48ba-b4b9-5ce7428ec111",
-            "name": "Kevin Paredes",
+            "name": "kevin paredes2",
             "rut": "17.892.246-7",
             "phone": "+56930962782",
-            "email": "administracion@tacam.cl",
-            "address": "Salar grande 121",
-            "inPrison": true,
+            "email": "kepa.vejar@gmail.com",
+            "address": "salar gandre 121",
+            "inPrison": false,
             "prisonModule": "",
-            "imputadoStatus": "imputado",
+            "imputadoStatus": "no_imputado",
             "imputadoModule": "",
-            "representative": {
-                "name": "Mauricio",
-                "lastName": "Mauro Tapia",
-                "rut": "17.891.221-3",
-                "phone": "+56930962782",
-                "email": "kepa.vejar@gmail.com",
-                "modulo": "",
-                "address": "Salar grande 121",
-                "represents": "Kevin Paredes"
-            },
+            "representative": null,
             "assignedTo": "",
             "createdByLawyer": "",
             "createdAt": "2026-04-15T01:05:57.557Z",
-            "updatedAt": "2026-04-15T01:05:57.557Z"
+            "updatedAt": "2026-04-20T21:33:03.764Z"
         },
         {
             "id": "da59698c-216c-4a7e-8f9d-403167d3f71a",
@@ -982,2019 +956,63 @@
                 "represents": "Carlos Cortes"
             },
             "createdAt": "2026-04-14T16:40:06.352Z",
-            "updatedAt": "2026-04-22T21:00:20.406Z"
-        },
-        {
-            "id": "e3c9ff90-5179-4129-9cc1-7df882610d27",
-            "name": "CARLOS ANGULO CARABALÍ",
-            "rut": "28.464.515-4",
-            "phone": "",
-            "email": "",
-            "address": "",
-            "inPrison": true,
-            "imputadoStatus": "imputado",
-            "imputadoModule": "",
-            "prisonModule": "",
-            "representative": {
-                "name": "",
-                "rut": "",
-                "phone": "",
-                "email": "",
-                "address": "",
-                "represents": "CARLOS ANGULO CARABALÍ"
-            },
-            "createdAt": "2026-04-22T23:30:39.126Z",
-            "updatedAt": "2026-04-23T00:26:47.240Z"
-        },
-        {
-            "id": "5492b882-08c6-42d2-beb8-a3d0d7d27e7d",
-            "name": "MARÍA JOSÉ HERNÁNDEZ GUERRERO",
-            "rut": "19.966.967-2",
-            "phone": "",
-            "email": "",
-            "address": "",
-            "inPrison": true,
-            "imputadoStatus": "imputado",
-            "imputadoModule": "",
-            "prisonModule": "",
-            "representative": {
-                "name": "",
-                "rut": "",
-                "phone": "",
-                "email": "",
-                "address": "",
-                "represents": "MARÍA JOSÉ HERNÁNDEZ GUERRERO"
-            },
-            "createdAt": "2026-04-22T23:30:39.126Z",
-            "updatedAt": "2026-04-23T00:26:47.240Z"
-        },
-        {
-            "id": "a715e7d5-bbfe-4cac-8838-de2bfe651752",
-            "name": "FREINY JOSE PARRA CHAVEZ",
-            "rut": "",
-            "phone": "",
-            "email": "",
-            "address": "",
-            "inPrison": true,
-            "imputadoStatus": "imputado",
-            "imputadoModule": "TALTAL",
-            "prisonModule": "TALTAL",
-            "representative": {
-                "name": "",
-                "rut": "",
-                "phone": "",
-                "email": "",
-                "address": "",
-                "represents": "FREINY JOSE PARRA CHAVEZ"
-            },
-            "createdAt": "2026-04-22T23:30:39.125Z",
-            "updatedAt": "2026-04-23T00:26:47.240Z"
-        },
-        {
-            "id": "b47ee238-a93e-4081-a523-cb5314b86851",
-            "name": "JOSUE DANIEL HERNÁNDEZ LÓPEZ",
-            "rut": "",
-            "phone": "",
-            "email": "",
-            "address": "",
-            "inPrison": true,
-            "imputadoStatus": "imputado",
-            "imputadoModule": "TALTAL",
-            "prisonModule": "TALTAL",
-            "representative": {
-                "name": "",
-                "rut": "",
-                "phone": "",
-                "email": "",
-                "address": "",
-                "represents": "JOSUE DANIEL HERNÁNDEZ LÓPEZ"
-            },
-            "createdAt": "2026-04-22T23:30:39.125Z",
-            "updatedAt": "2026-04-23T00:26:47.240Z"
-        },
-        {
-            "id": "9afe37dd-e25f-4ce7-903a-0255bf9e14db",
-            "name": "MARIA COROMOTO GUTIERREZ",
-            "rut": "21.790.563-K",
-            "phone": "",
-            "email": "",
-            "address": "",
-            "inPrison": true,
-            "imputadoStatus": "imputado",
-            "imputadoModule": "",
-            "prisonModule": "",
-            "representative": {
-                "name": "",
-                "rut": "",
-                "phone": "",
-                "email": "",
-                "address": "",
-                "represents": "MARIA COROMOTO GUTIERREZ"
-            },
-            "createdAt": "2026-04-22T23:30:39.125Z",
-            "updatedAt": "2026-04-23T00:26:47.240Z"
-        },
-        {
-            "id": "6c29e89c-a95f-4b98-a0ce-f6183fddd37c",
-            "name": "MIGUEL CHAVEZ VALENCIA",
-            "rut": "24.207.593-5",
-            "phone": "",
-            "email": "",
-            "address": "",
-            "inPrison": true,
-            "imputadoStatus": "imputado",
-            "imputadoModule": "46",
-            "prisonModule": "46",
-            "representative": {
-                "name": "",
-                "rut": "",
-                "phone": "",
-                "email": "",
-                "address": "",
-                "represents": "MIGUEL CHAVEZ VALENCIA"
-            },
-            "createdAt": "2026-04-22T23:30:39.125Z",
-            "updatedAt": "2026-04-23T00:26:47.240Z"
-        },
-        {
-            "id": "c1918f23-41c5-47e7-b8d9-83d797200120",
-            "name": "ARNOL JOSE JARAMILLO GAITAN",
-            "rut": "23.939.734-9",
-            "phone": "",
-            "email": "",
-            "address": "",
-            "inPrison": true,
-            "imputadoStatus": "imputado",
-            "imputadoModule": "",
-            "prisonModule": "",
-            "representative": {
-                "name": "",
-                "rut": "",
-                "phone": "",
-                "email": "",
-                "address": "",
-                "represents": "ARNOL JOSE JARAMILLO GAITAN"
-            },
-            "createdAt": "2026-04-22T23:30:39.125Z",
-            "updatedAt": "2026-04-23T00:26:47.240Z"
-        },
-        {
-            "id": "4a49c449-f50d-403b-93ad-886bc9d42743",
-            "name": "JHONSON CAÑAR URBANO",
-            "rut": "25.378.621-3",
-            "phone": "",
-            "email": "",
-            "address": "",
-            "inPrison": true,
-            "imputadoStatus": "imputado",
-            "imputadoModule": "",
-            "prisonModule": "",
-            "representative": {
-                "name": "",
-                "rut": "",
-                "phone": "",
-                "email": "",
-                "address": "",
-                "represents": "JHONSON CAÑAR URBANO"
-            },
-            "createdAt": "2026-04-22T23:30:39.125Z",
-            "updatedAt": "2026-04-23T00:26:47.240Z"
-        },
-        {
-            "id": "bc5a7b4c-b4ab-44df-a5b7-16ce917df266",
-            "name": "JEIMY VERONICA ALISTE GALLEGOS",
-            "rut": "19.104.070-8",
-            "phone": "",
-            "email": "",
-            "address": "",
-            "inPrison": true,
-            "imputadoStatus": "imputado",
-            "imputadoModule": "",
-            "prisonModule": "",
-            "representative": {
-                "name": "",
-                "rut": "",
-                "phone": "",
-                "email": "",
-                "address": "",
-                "represents": "JEIMY VERONICA ALISTE GALLEGOS"
-            },
-            "createdAt": "2026-04-22T23:30:39.125Z",
-            "updatedAt": "2026-04-23T00:26:47.240Z"
-        },
-        {
-            "id": "13356348-6dbf-4feb-9580-5930667023c4",
-            "name": "ROBERT ALEXANDER LINARES",
-            "rut": "14.887.560-K",
-            "phone": "",
-            "email": "",
-            "address": "",
-            "inPrison": true,
-            "imputadoStatus": "imputado",
-            "imputadoModule": "",
-            "prisonModule": "",
-            "representative": {
-                "name": "",
-                "rut": "",
-                "phone": "",
-                "email": "",
-                "address": "",
-                "represents": "ROBERT ALEXANDER LINARES"
-            },
-            "createdAt": "2026-04-22T23:30:39.125Z",
-            "updatedAt": "2026-04-23T00:26:47.240Z"
-        },
-        {
-            "id": "a8c6d61a-c39d-4013-85f2-2ac96e0558d0",
-            "name": "JONATHAN PARRA MARQUEZ",
-            "rut": "",
-            "phone": "",
-            "email": "",
-            "address": "",
-            "inPrison": true,
-            "imputadoStatus": "imputado",
-            "imputadoModule": "",
-            "prisonModule": "",
-            "representative": {
-                "name": "",
-                "rut": "",
-                "phone": "",
-                "email": "",
-                "address": "",
-                "represents": "JONATHAN PARRA MARQUEZ"
-            },
-            "createdAt": "2026-04-22T23:30:39.125Z",
-            "updatedAt": "2026-04-23T00:26:47.240Z"
-        },
-        {
-            "id": "1f8e0cdf-a1c3-49e8-8da8-c85515fbcf69",
-            "name": "MILTON GUERRA RAMÍREZ",
-            "rut": "28.483.256-6",
-            "phone": "",
-            "email": "",
-            "address": "",
-            "inPrison": true,
-            "imputadoStatus": "imputado",
-            "imputadoModule": "",
-            "prisonModule": "",
-            "representative": {
-                "name": "",
-                "rut": "",
-                "phone": "",
-                "email": "",
-                "address": "",
-                "represents": "MILTON GUERRA RAMÍREZ"
-            },
-            "createdAt": "2026-04-22T23:30:39.125Z",
-            "updatedAt": "2026-04-23T00:26:47.240Z"
-        },
-        {
-            "id": "c27e9d39-214f-4372-8f04-a452122b20fa",
-            "name": "DYLAN DIAZ DIAZ",
-            "rut": "20.905.366-7",
-            "phone": "",
-            "email": "",
-            "address": "",
-            "inPrison": true,
-            "imputadoStatus": "imputado",
-            "imputadoModule": "",
-            "prisonModule": "",
-            "representative": {
-                "name": "",
-                "rut": "",
-                "phone": "",
-                "email": "",
-                "address": "",
-                "represents": "DYLAN DIAZ DIAZ"
-            },
-            "createdAt": "2026-04-22T23:30:39.125Z",
-            "updatedAt": "2026-04-23T00:26:47.240Z"
-        },
-        {
-            "id": "4c5db004-6c83-441b-82a8-aeccc981385e",
-            "name": "ALEJANDRO IGNACIO SANHUEZA PANTA",
-            "rut": "21.937.839-4",
-            "phone": "",
-            "email": "",
-            "address": "",
-            "inPrison": true,
-            "imputadoStatus": "imputado",
-            "imputadoModule": "",
-            "prisonModule": "",
-            "representative": {
-                "name": "",
-                "rut": "",
-                "phone": "",
-                "email": "",
-                "address": "",
-                "represents": "ALEJANDRO IGNACIO SANHUEZA PANTA"
-            },
-            "createdAt": "2026-04-22T23:30:39.125Z",
-            "updatedAt": "2026-04-23T00:26:47.240Z"
-        },
-        {
-            "id": "d5d2c8bf-86df-4d8c-9ef1-c195e3fd491e",
-            "name": "WILSON ARGENIS MALDONADO SALAS",
-            "rut": "14.953.103-3",
-            "phone": "",
-            "email": "",
-            "address": "",
-            "inPrison": true,
-            "imputadoStatus": "imputado",
-            "imputadoModule": "",
-            "prisonModule": "",
-            "representative": {
-                "name": "",
-                "rut": "",
-                "phone": "",
-                "email": "",
-                "address": "",
-                "represents": "WILSON ARGENIS MALDONADO SALAS"
-            },
-            "createdAt": "2026-04-22T23:30:39.125Z",
-            "updatedAt": "2026-04-23T00:26:47.240Z"
-        },
-        {
-            "id": "cd895cfa-92d1-4514-aa27-081d49ad466b",
-            "name": "KARINA VALVERDE CAICEDO",
-            "rut": "28.274.082-6",
-            "phone": "",
-            "email": "",
-            "address": "",
-            "inPrison": true,
-            "imputadoStatus": "imputado",
-            "imputadoModule": "",
-            "prisonModule": "",
-            "representative": {
-                "name": "",
-                "rut": "",
-                "phone": "",
-                "email": "",
-                "address": "",
-                "represents": "KARINA VALVERDE CAICEDO"
-            },
-            "createdAt": "2026-04-22T23:30:39.125Z",
-            "updatedAt": "2026-04-23T00:26:47.240Z"
-        },
-        {
-            "id": "6e37d0f6-49c5-4154-a6fe-2fd395647fb4",
-            "name": "DAYRON RENTERIA HURTADO",
-            "rut": "",
-            "phone": "",
-            "email": "",
-            "address": "",
-            "inPrison": true,
-            "imputadoStatus": "imputado",
-            "imputadoModule": "",
-            "prisonModule": "",
-            "representative": {
-                "name": "",
-                "rut": "",
-                "phone": "",
-                "email": "",
-                "address": "",
-                "represents": "DAYRON RENTERIA HURTADO"
-            },
-            "createdAt": "2026-04-22T23:30:39.125Z",
-            "updatedAt": "2026-04-23T00:26:47.240Z"
-        },
-        {
-            "id": "47f94f47-6918-4087-a648-6783882025ba",
-            "name": "SALOME DAVME CARRASCO",
-            "rut": "",
-            "phone": "",
-            "email": "",
-            "address": "",
-            "inPrison": true,
-            "imputadoStatus": "imputado",
-            "imputadoModule": "",
-            "prisonModule": "",
-            "representative": {
-                "name": "",
-                "rut": "",
-                "phone": "",
-                "email": "",
-                "address": "",
-                "represents": "SALOME DAVME CARRASCO"
-            },
-            "createdAt": "2026-04-22T23:30:39.125Z",
-            "updatedAt": "2026-04-23T00:26:47.240Z"
-        },
-        {
-            "id": "c6b4fa25-16f5-4d39-aed1-403496b597fa",
-            "name": "BAYRON ALEXANDER OYARCE LEAL",
-            "rut": "20.545.290-7",
-            "phone": "",
-            "email": "",
-            "address": "",
-            "inPrison": true,
-            "imputadoStatus": "imputado",
-            "imputadoModule": "",
-            "prisonModule": "",
-            "representative": {
-                "name": "",
-                "rut": "",
-                "phone": "",
-                "email": "",
-                "address": "",
-                "represents": "BAYRON ALEXANDER OYARCE LEAL"
-            },
-            "createdAt": "2026-04-22T23:30:39.125Z",
-            "updatedAt": "2026-04-23T00:26:47.240Z"
-        },
-        {
-            "id": "566470fc-d5b5-4c09-a373-a1ee0dffe672",
-            "name": "JERITZON ALFREDO PEREZ MOLINA",
-            "rut": "",
-            "phone": "",
-            "email": "",
-            "address": "",
-            "inPrison": true,
-            "imputadoStatus": "imputado",
-            "imputadoModule": "",
-            "prisonModule": "",
-            "representative": {
-                "name": "",
-                "rut": "",
-                "phone": "",
-                "email": "",
-                "address": "",
-                "represents": "JERITZON ALFREDO PEREZ MOLINA"
-            },
-            "createdAt": "2026-04-22T23:30:39.125Z",
-            "updatedAt": "2026-04-23T00:26:47.240Z"
-        },
-        {
-            "id": "078c7286-48b0-40e3-9810-3f7cdb23c33b",
-            "name": "NICOLAS ANDRES DIAZ GUERRERO",
-            "rut": "21.090.473-0",
-            "phone": "",
-            "email": "",
-            "address": "",
-            "inPrison": true,
-            "imputadoStatus": "imputado",
-            "imputadoModule": "",
-            "prisonModule": "",
-            "representative": {
-                "name": "",
-                "rut": "",
-                "phone": "",
-                "email": "",
-                "address": "",
-                "represents": "NICOLAS ANDRES DIAZ GUERRERO"
-            },
-            "createdAt": "2026-04-22T23:30:39.125Z",
-            "updatedAt": "2026-04-23T00:26:47.240Z"
-        },
-        {
-            "id": "6279c51e-1c79-48c3-a080-c1440606b368",
-            "name": "ANGELY PAOLA SALAZAR GUERRERO",
-            "rut": "16.438.072-6",
-            "phone": "",
-            "email": "",
-            "address": "",
-            "inPrison": true,
-            "imputadoStatus": "imputado",
-            "imputadoModule": "",
-            "prisonModule": "",
-            "representative": {
-                "name": "",
-                "rut": "",
-                "phone": "",
-                "email": "",
-                "address": "",
-                "represents": "ANGELY PAOLA SALAZAR GUERRERO"
-            },
-            "createdAt": "2026-04-22T23:30:39.125Z",
-            "updatedAt": "2026-04-23T00:26:47.240Z"
-        },
-        {
-            "id": "2c9e5e52-02fc-4df7-9640-dbf90c9d3217",
-            "name": "RAUL DODDIS PERALTA",
-            "rut": "",
-            "phone": "",
-            "email": "",
-            "address": "",
-            "inPrison": true,
-            "imputadoStatus": "imputado",
-            "imputadoModule": "",
-            "prisonModule": "",
-            "representative": {
-                "name": "",
-                "rut": "",
-                "phone": "",
-                "email": "",
-                "address": "",
-                "represents": "RAUL DODDIS PERALTA"
-            },
-            "createdAt": "2026-04-22T23:30:39.125Z",
-            "updatedAt": "2026-04-23T00:26:47.240Z"
-        },
-        {
-            "id": "835360dd-3a30-49dd-83a5-3585226cb491",
-            "name": "RAFAEL ANGEL MACHADO NARANJO",
-            "rut": "28.219.948-3",
-            "phone": "",
-            "email": "",
-            "address": "",
-            "inPrison": true,
-            "imputadoStatus": "imputado",
-            "imputadoModule": "",
-            "prisonModule": "",
-            "representative": {
-                "name": "",
-                "rut": "",
-                "phone": "",
-                "email": "",
-                "address": "",
-                "represents": "RAFAEL ANGEL MACHADO NARANJO"
-            },
-            "createdAt": "2026-04-22T23:30:39.125Z",
-            "updatedAt": "2026-04-23T00:26:47.240Z"
-        },
-        {
-            "id": "64e514bc-0bdf-4db0-9f1c-7e2c1dffa75a",
-            "name": "YEFERSON STIVEN CHACON VILLALOBOS",
-            "rut": "",
-            "phone": "",
-            "email": "",
-            "address": "",
-            "inPrison": true,
-            "imputadoStatus": "imputado",
-            "imputadoModule": "TALTAL",
-            "prisonModule": "TALTAL",
-            "representative": {
-                "name": "",
-                "rut": "",
-                "phone": "",
-                "email": "",
-                "address": "",
-                "represents": "YEFERSON STIVEN CHACON VILLALOBOS"
-            },
-            "createdAt": "2026-04-22T23:30:39.125Z",
-            "updatedAt": "2026-04-23T00:26:47.240Z"
-        },
-        {
-            "id": "e041fe39-f577-4a51-bdee-78919c510ff0",
-            "name": "SCARLETT LISET CAUTÍN PERES",
-            "rut": "",
-            "phone": "",
-            "email": "",
-            "address": "",
-            "inPrison": true,
-            "imputadoStatus": "imputado",
-            "imputadoModule": "",
-            "prisonModule": "",
-            "representative": {
-                "name": "",
-                "rut": "",
-                "phone": "",
-                "email": "",
-                "address": "",
-                "represents": "SCARLETT LISET CAUTÍN PERES"
-            },
-            "createdAt": "2026-04-22T23:30:39.125Z",
-            "updatedAt": "2026-04-23T00:26:47.240Z"
-        },
-        {
-            "id": "84e24bc0-1afa-47b9-9a1e-c9b11276ff13",
-            "name": "ALVARO GIMENEZ GONZALEZ",
-            "rut": "21.201.806-6",
-            "phone": "",
-            "email": "",
-            "address": "",
-            "inPrison": true,
-            "imputadoStatus": "imputado",
-            "imputadoModule": "",
-            "prisonModule": "",
-            "representative": {
-                "name": "",
-                "rut": "",
-                "phone": "",
-                "email": "",
-                "address": "",
-                "represents": "ALVARO GIMENEZ GONZALEZ"
-            },
-            "createdAt": "2026-04-22T23:30:39.125Z",
-            "updatedAt": "2026-04-23T00:26:47.240Z"
-        },
-        {
-            "id": "f3e89428-28a8-45dd-99e6-65e5906f59f7",
-            "name": "MIGUEL AVENDAÑO MALDONADO",
-            "rut": "19.397.642-5",
-            "phone": "",
-            "email": "",
-            "address": "",
-            "inPrison": true,
-            "imputadoStatus": "imputado",
-            "imputadoModule": "",
-            "prisonModule": "",
-            "representative": {
-                "name": "",
-                "rut": "",
-                "phone": "",
-                "email": "",
-                "address": "",
-                "represents": "MIGUEL AVENDAÑO MALDONADO"
-            },
-            "createdAt": "2026-04-22T23:30:39.125Z",
-            "updatedAt": "2026-04-23T00:26:47.240Z"
-        },
-        {
-            "id": "0eb7e1d6-b5a1-4752-b276-36b87051f3ba",
-            "name": "KATHERINE DAYANA RAMIREZ QUINTERO",
-            "rut": "",
-            "phone": "",
-            "email": "",
-            "address": "",
-            "inPrison": true,
-            "imputadoStatus": "imputado",
-            "imputadoModule": "",
-            "prisonModule": "",
-            "representative": {
-                "name": "",
-                "rut": "",
-                "phone": "",
-                "email": "",
-                "address": "",
-                "represents": "KATHERINE DAYANA RAMIREZ QUINTERO"
-            },
-            "createdAt": "2026-04-22T23:30:39.125Z",
-            "updatedAt": "2026-04-23T00:26:47.240Z"
-        },
-        {
-            "id": "2e87c4b3-8d3b-45e6-b3e7-f9148bd526ce",
-            "name": "EVELIN ANDREA GALLOSO NAVARRO",
-            "rut": "14.106.430-6",
-            "phone": "",
-            "email": "",
-            "address": "",
-            "inPrison": true,
-            "imputadoStatus": "imputado",
-            "imputadoModule": "",
-            "prisonModule": "",
-            "representative": {
-                "name": "",
-                "rut": "",
-                "phone": "",
-                "email": "",
-                "address": "",
-                "represents": "EVELIN ANDREA GALLOSO NAVARRO"
-            },
-            "createdAt": "2026-04-22T23:30:39.125Z",
-            "updatedAt": "2026-04-23T00:26:47.240Z"
-        },
-        {
-            "id": "4c1a2661-898b-44ea-bc1c-b36d1350296b",
-            "name": "CARMEN MARISCAL CLAROS",
-            "rut": "",
-            "phone": "",
-            "email": "",
-            "address": "",
-            "inPrison": true,
-            "imputadoStatus": "imputado",
-            "imputadoModule": "",
-            "prisonModule": "",
-            "representative": {
-                "name": "",
-                "rut": "",
-                "phone": "",
-                "email": "",
-                "address": "",
-                "represents": "CARMEN MARISCAL CLAROS"
-            },
-            "createdAt": "2026-04-22T23:30:39.125Z",
-            "updatedAt": "2026-04-23T00:26:47.240Z"
-        },
-        {
-            "id": "bed314ca-6990-438e-b60b-504e62135330",
-            "name": "CRISTIAN FERNANDO LOPEZ MAYO",
-            "rut": "26.050081-3",
-            "phone": "",
-            "email": "",
-            "address": "",
-            "inPrison": true,
-            "imputadoStatus": "imputado",
-            "imputadoModule": "",
-            "prisonModule": "",
-            "representative": {
-                "name": "",
-                "rut": "",
-                "phone": "",
-                "email": "",
-                "address": "",
-                "represents": "CRISTIAN FERNANDO LOPEZ MAYO"
-            },
-            "createdAt": "2026-04-22T23:30:39.125Z",
-            "updatedAt": "2026-04-23T00:26:47.240Z"
-        },
-        {
-            "id": "d312b235-4701-47b6-88ea-f1ec53efa215",
-            "name": "ESTHER RAMOS CRUZ",
-            "rut": "27.543.353-5",
-            "phone": "",
-            "email": "",
-            "address": "",
-            "inPrison": true,
-            "imputadoStatus": "imputado",
-            "imputadoModule": "",
-            "prisonModule": "",
-            "representative": {
-                "name": "",
-                "rut": "",
-                "phone": "",
-                "email": "",
-                "address": "",
-                "represents": "ESTHER RAMOS CRUZ"
-            },
-            "createdAt": "2026-04-22T23:30:39.125Z",
-            "updatedAt": "2026-04-23T00:26:47.240Z"
-        },
-        {
-            "id": "9cadf1a6-3497-45d5-a147-46cb9693a0fa",
-            "name": "NIBALDO ROJAS CASTILLO",
-            "rut": "",
-            "phone": "",
-            "email": "",
-            "address": "",
-            "inPrison": true,
-            "imputadoStatus": "imputado",
-            "imputadoModule": "",
-            "prisonModule": "",
-            "representative": {
-                "name": "",
-                "rut": "",
-                "phone": "",
-                "email": "",
-                "address": "",
-                "represents": "NIBALDO ROJAS CASTILLO"
-            },
-            "createdAt": "2026-04-22T23:30:39.125Z",
-            "updatedAt": "2026-04-23T00:26:47.240Z"
-        },
-        {
-            "id": "ad35504d-5a97-4038-97e8-c7098de624a6",
-            "name": "CRISTIAN ALEJANDRO CARDONA CHICAIZA",
-            "rut": "",
-            "phone": "",
-            "email": "",
-            "address": "",
-            "inPrison": true,
-            "imputadoStatus": "imputado",
-            "imputadoModule": "",
-            "prisonModule": "",
-            "representative": {
-                "name": "",
-                "rut": "",
-                "phone": "",
-                "email": "",
-                "address": "",
-                "represents": "CRISTIAN ALEJANDRO CARDONA CHICAIZA"
-            },
-            "createdAt": "2026-04-22T23:30:39.125Z",
-            "updatedAt": "2026-04-23T00:26:47.240Z"
-        },
-        {
-            "id": "341ba8e1-fd61-4fb0-ac63-1468c4ba9e0e",
-            "name": "BORIS WILSON JIMENEZ DONOSO",
-            "rut": "69.479.08-1",
-            "phone": "",
-            "email": "",
-            "address": "",
-            "inPrison": true,
-            "imputadoStatus": "imputado",
-            "imputadoModule": "",
-            "prisonModule": "",
-            "representative": {
-                "name": "",
-                "rut": "",
-                "phone": "",
-                "email": "",
-                "address": "",
-                "represents": "BORIS WILSON JIMENEZ DONOSO"
-            },
-            "createdAt": "2026-04-22T23:30:39.125Z",
-            "updatedAt": "2026-04-23T00:26:47.240Z"
-        },
-        {
-            "id": "65c6f85b-53fc-42e6-ac4f-bed1783945d0",
-            "name": "MARCOS RONALDO CONTRERAS CARRILLO",
-            "rut": "22697616",
-            "phone": "",
-            "email": "",
-            "address": "",
-            "inPrison": true,
-            "imputadoStatus": "imputado",
-            "imputadoModule": "",
-            "prisonModule": "",
-            "representative": {
-                "name": "",
-                "rut": "",
-                "phone": "",
-                "email": "",
-                "address": "",
-                "represents": "MARCOS RONALDO CONTRERAS CARRILLO"
-            },
-            "createdAt": "2026-04-22T23:30:39.125Z",
-            "updatedAt": "2026-04-23T00:26:47.240Z"
-        },
-        {
-            "id": "988267be-5455-4a5e-bffa-06244bcb6f8b",
-            "name": "MAO FRANCISCO RODRÍGUEZ VALVERDE",
-            "rut": "25.040.854-4",
-            "phone": "",
-            "email": "",
-            "address": "",
-            "inPrison": true,
-            "imputadoStatus": "imputado",
-            "imputadoModule": "",
-            "prisonModule": "",
-            "representative": {
-                "name": "",
-                "rut": "",
-                "phone": "",
-                "email": "",
-                "address": "",
-                "represents": "MAO FRANCISCO RODRÍGUEZ VALVERDE"
-            },
-            "createdAt": "2026-04-22T23:30:39.125Z",
-            "updatedAt": "2026-04-23T00:26:47.240Z"
-        },
-        {
-            "id": "0ec3d2bf-ca30-44e0-808c-646da8557079",
-            "name": "HUGO VICENCIO PEÑA",
-            "rut": "18.790.211-8",
-            "phone": "",
-            "email": "",
-            "address": "",
-            "inPrison": true,
-            "imputadoStatus": "imputado",
-            "imputadoModule": "",
-            "prisonModule": "",
-            "representative": {
-                "name": "",
-                "rut": "",
-                "phone": "",
-                "email": "",
-                "address": "",
-                "represents": "HUGO VICENCIO PEÑA"
-            },
-            "createdAt": "2026-04-22T23:30:39.125Z",
-            "updatedAt": "2026-04-23T00:26:47.239Z"
-        },
-        {
-            "id": "47e76d73-8ca6-45d6-9258-fef19b1116fd",
-            "name": "SEBASTIAN IGNACIO AGUIRRE PIÑONES",
-            "rut": "21.028.523-7",
-            "phone": "",
-            "email": "",
-            "address": "",
-            "inPrison": true,
-            "imputadoStatus": "imputado",
-            "imputadoModule": "",
-            "prisonModule": "",
-            "representative": {
-                "name": "",
-                "rut": "",
-                "phone": "",
-                "email": "",
-                "address": "",
-                "represents": "SEBASTIAN IGNACIO AGUIRRE PIÑONES"
-            },
-            "createdAt": "2026-04-22T23:30:39.125Z",
-            "updatedAt": "2026-04-23T00:26:47.239Z"
-        },
-        {
-            "id": "c81bcd6d-439e-4ba1-9ead-1484c7f6eeb1",
-            "name": "CARLOS ANGULO CARABALÍ",
-            "rut": "28.464.515-4",
-            "phone": "",
-            "email": "",
-            "address": "",
-            "inPrison": true,
-            "imputadoStatus": "imputado",
-            "imputadoModule": "",
-            "prisonModule": "",
-            "representative": {
-                "name": "",
-                "rut": "",
-                "phone": "",
-                "email": "",
-                "address": "",
-                "represents": "CARLOS ANGULO CARABALÍ"
-            },
-            "createdAt": "2026-04-22T20:53:55.211Z",
-            "updatedAt": "2026-04-23T00:17:59.456Z"
-        },
-        {
-            "id": "2c064458-091c-4f60-9fe8-5c419a3864e7",
-            "name": "MARÍA JOSÉ HERNÁNDEZ GUERRERO",
-            "rut": "19.966.967-2",
-            "phone": "",
-            "email": "",
-            "address": "",
-            "inPrison": true,
-            "imputadoStatus": "imputado",
-            "imputadoModule": "",
-            "prisonModule": "",
-            "representative": {
-                "name": "",
-                "rut": "",
-                "phone": "",
-                "email": "",
-                "address": "",
-                "represents": "MARÍA JOSÉ HERNÁNDEZ GUERRERO"
-            },
-            "createdAt": "2026-04-22T20:53:55.211Z",
-            "updatedAt": "2026-04-23T00:17:59.456Z"
-        },
-        {
-            "id": "6f561f5f-b1dd-4bd7-b2ed-34e3b6e01e63",
-            "name": "FREINY JOSE PARRA CHAVEZ",
-            "rut": "",
-            "phone": "",
-            "email": "",
-            "address": "",
-            "inPrison": true,
-            "imputadoStatus": "imputado",
-            "imputadoModule": "TALTAL",
-            "prisonModule": "TALTAL",
-            "representative": {
-                "name": "",
-                "rut": "",
-                "phone": "",
-                "email": "",
-                "address": "",
-                "represents": "FREINY JOSE PARRA CHAVEZ"
-            },
-            "createdAt": "2026-04-22T20:53:55.211Z",
-            "updatedAt": "2026-04-23T00:17:59.456Z"
-        },
-        {
-            "id": "6169a4f9-6589-4df1-a28f-4cf5adb77085",
-            "name": "JOSUE DANIEL HERNÁNDEZ LÓPEZ",
-            "rut": "",
-            "phone": "",
-            "email": "",
-            "address": "",
-            "inPrison": true,
-            "imputadoStatus": "imputado",
-            "imputadoModule": "TALTAL",
-            "prisonModule": "TALTAL",
-            "representative": {
-                "name": "",
-                "rut": "",
-                "phone": "",
-                "email": "",
-                "address": "",
-                "represents": "JOSUE DANIEL HERNÁNDEZ LÓPEZ"
-            },
-            "createdAt": "2026-04-22T20:53:55.211Z",
-            "updatedAt": "2026-04-23T00:17:59.456Z"
-        },
-        {
-            "id": "6f699d8d-e9ab-4a00-99b5-9d19efabcb46",
-            "name": "MARIA COROMOTO GUTIERREZ",
-            "rut": "21.790.563-K",
-            "phone": "",
-            "email": "",
-            "address": "",
-            "inPrison": true,
-            "imputadoStatus": "imputado",
-            "imputadoModule": "",
-            "prisonModule": "",
-            "representative": {
-                "name": "",
-                "rut": "",
-                "phone": "",
-                "email": "",
-                "address": "",
-                "represents": "MARIA COROMOTO GUTIERREZ"
-            },
-            "createdAt": "2026-04-22T20:53:55.211Z",
-            "updatedAt": "2026-04-23T00:17:59.456Z"
-        },
-        {
-            "id": "727b2e14-264d-4a09-9c90-de552c9e780d",
-            "name": "MIGUEL CHAVEZ VALENCIA",
-            "rut": "24.207.593-5",
-            "phone": "",
-            "email": "",
-            "address": "",
-            "inPrison": true,
-            "imputadoStatus": "imputado",
-            "imputadoModule": "46",
-            "prisonModule": "46",
-            "representative": {
-                "name": "",
-                "rut": "",
-                "phone": "",
-                "email": "",
-                "address": "",
-                "represents": "MIGUEL CHAVEZ VALENCIA"
-            },
-            "createdAt": "2026-04-22T20:53:55.211Z",
-            "updatedAt": "2026-04-23T00:17:59.456Z"
-        },
-        {
-            "id": "c91d5523-2d2c-4788-8c17-f2308024bdab",
-            "name": "ARNOL JOSE JARAMILLO GAITAN",
-            "rut": "23.939.734-9",
-            "phone": "",
-            "email": "",
-            "address": "",
-            "inPrison": true,
-            "imputadoStatus": "imputado",
-            "imputadoModule": "",
-            "prisonModule": "",
-            "representative": {
-                "name": "",
-                "rut": "",
-                "phone": "",
-                "email": "",
-                "address": "",
-                "represents": "ARNOL JOSE JARAMILLO GAITAN"
-            },
-            "createdAt": "2026-04-22T20:53:55.211Z",
-            "updatedAt": "2026-04-23T00:17:59.456Z"
-        },
-        {
-            "id": "f77586a8-8857-40ef-9ce1-8b6a46f6c0ca",
-            "name": "JHONSON CAÑAR URBANO",
-            "rut": "25.378.621-3",
-            "phone": "",
-            "email": "",
-            "address": "",
-            "inPrison": true,
-            "imputadoStatus": "imputado",
-            "imputadoModule": "",
-            "prisonModule": "",
-            "representative": {
-                "name": "",
-                "rut": "",
-                "phone": "",
-                "email": "",
-                "address": "",
-                "represents": "JHONSON CAÑAR URBANO"
-            },
-            "createdAt": "2026-04-22T20:53:55.211Z",
-            "updatedAt": "2026-04-23T00:17:59.456Z"
-        },
-        {
-            "id": "b5563bb2-b267-410b-968e-7949069e333e",
-            "name": "JEIMY VERONICA ALISTE GALLEGOS",
-            "rut": "19.104.070-8",
-            "phone": "",
-            "email": "",
-            "address": "",
-            "inPrison": true,
-            "imputadoStatus": "imputado",
-            "imputadoModule": "",
-            "prisonModule": "",
-            "representative": {
-                "name": "",
-                "rut": "",
-                "phone": "",
-                "email": "",
-                "address": "",
-                "represents": "JEIMY VERONICA ALISTE GALLEGOS"
-            },
-            "createdAt": "2026-04-22T20:53:55.211Z",
-            "updatedAt": "2026-04-23T00:17:59.456Z"
-        },
-        {
-            "id": "7699231f-11b4-4f66-9305-469ab0978f38",
-            "name": "ROBERT ALEXANDER LINARES",
-            "rut": "14.887.560-K",
-            "phone": "",
-            "email": "",
-            "address": "",
-            "inPrison": true,
-            "imputadoStatus": "imputado",
-            "imputadoModule": "",
-            "prisonModule": "",
-            "representative": {
-                "name": "",
-                "rut": "",
-                "phone": "",
-                "email": "",
-                "address": "",
-                "represents": "ROBERT ALEXANDER LINARES"
-            },
-            "createdAt": "2026-04-22T20:53:55.211Z",
-            "updatedAt": "2026-04-23T00:17:59.456Z"
-        },
-        {
-            "id": "9f52a67c-33a2-49d2-92f6-28fc3a1497e8",
-            "name": "JONATHAN PARRA MARQUEZ",
-            "rut": "",
-            "phone": "",
-            "email": "",
-            "address": "",
-            "inPrison": true,
-            "imputadoStatus": "imputado",
-            "imputadoModule": "",
-            "prisonModule": "",
-            "representative": {
-                "name": "",
-                "rut": "",
-                "phone": "",
-                "email": "",
-                "address": "",
-                "represents": "JONATHAN PARRA MARQUEZ"
-            },
-            "createdAt": "2026-04-22T20:53:55.211Z",
-            "updatedAt": "2026-04-23T00:17:59.456Z"
-        },
-        {
-            "id": "2c0d0a90-d84b-441c-831e-5d57b3b4b178",
-            "name": "MILTON GUERRA RAMÍREZ",
-            "rut": "28.483.256-6",
-            "phone": "",
-            "email": "",
-            "address": "",
-            "inPrison": true,
-            "imputadoStatus": "imputado",
-            "imputadoModule": "",
-            "prisonModule": "",
-            "representative": {
-                "name": "",
-                "rut": "",
-                "phone": "",
-                "email": "",
-                "address": "",
-                "represents": "MILTON GUERRA RAMÍREZ"
-            },
-            "createdAt": "2026-04-22T20:53:55.211Z",
-            "updatedAt": "2026-04-23T00:17:59.456Z"
-        },
-        {
-            "id": "3170dda6-b4ff-4c20-9895-abc06633cdae",
-            "name": "DYLAN DIAZ DIAZ",
-            "rut": "20.905.366-7",
-            "phone": "",
-            "email": "",
-            "address": "",
-            "inPrison": true,
-            "imputadoStatus": "imputado",
-            "imputadoModule": "",
-            "prisonModule": "",
-            "representative": {
-                "name": "",
-                "rut": "",
-                "phone": "",
-                "email": "",
-                "address": "",
-                "represents": "DYLAN DIAZ DIAZ"
-            },
-            "createdAt": "2026-04-22T20:53:55.211Z",
-            "updatedAt": "2026-04-23T00:17:59.456Z"
-        },
-        {
-            "id": "d14862ab-81cc-4e1e-ba4e-c300e86e4b7c",
-            "name": "ALEJANDRO IGNACIO SANHUEZA PANTA",
-            "rut": "21.937.839-4",
-            "phone": "",
-            "email": "",
-            "address": "",
-            "inPrison": true,
-            "imputadoStatus": "imputado",
-            "imputadoModule": "",
-            "prisonModule": "",
-            "representative": {
-                "name": "",
-                "rut": "",
-                "phone": "",
-                "email": "",
-                "address": "",
-                "represents": "ALEJANDRO IGNACIO SANHUEZA PANTA"
-            },
-            "createdAt": "2026-04-22T20:53:55.211Z",
-            "updatedAt": "2026-04-23T00:17:59.456Z"
-        },
-        {
-            "id": "63967bc7-4aed-4d57-adea-74e1e14085c1",
-            "name": "WILSON ARGENIS MALDONADO SALAS",
-            "rut": "14.953.103-3",
-            "phone": "",
-            "email": "",
-            "address": "",
-            "inPrison": true,
-            "imputadoStatus": "imputado",
-            "imputadoModule": "",
-            "prisonModule": "",
-            "representative": {
-                "name": "",
-                "rut": "",
-                "phone": "",
-                "email": "",
-                "address": "",
-                "represents": "WILSON ARGENIS MALDONADO SALAS"
-            },
-            "createdAt": "2026-04-22T20:53:55.211Z",
-            "updatedAt": "2026-04-23T00:17:59.456Z"
-        },
-        {
-            "id": "b849f4c0-9bb4-456b-8d42-0eaae444b77f",
-            "name": "KARINA VALVERDE CAICEDO",
-            "rut": "28.274.082-6",
-            "phone": "",
-            "email": "",
-            "address": "",
-            "inPrison": true,
-            "imputadoStatus": "imputado",
-            "imputadoModule": "",
-            "prisonModule": "",
-            "representative": {
-                "name": "",
-                "rut": "",
-                "phone": "",
-                "email": "",
-                "address": "",
-                "represents": "KARINA VALVERDE CAICEDO"
-            },
-            "createdAt": "2026-04-22T20:53:55.211Z",
-            "updatedAt": "2026-04-23T00:17:59.456Z"
-        },
-        {
-            "id": "1c3a1019-02e4-4f8c-af2c-bc6fda0a6d85",
-            "name": "DAYRON RENTERIA HURTADO",
-            "rut": "",
-            "phone": "",
-            "email": "",
-            "address": "",
-            "inPrison": true,
-            "imputadoStatus": "imputado",
-            "imputadoModule": "",
-            "prisonModule": "",
-            "representative": {
-                "name": "",
-                "rut": "",
-                "phone": "",
-                "email": "",
-                "address": "",
-                "represents": "DAYRON RENTERIA HURTADO"
-            },
-            "createdAt": "2026-04-22T20:53:55.211Z",
-            "updatedAt": "2026-04-23T00:17:59.456Z"
-        },
-        {
-            "id": "5493272b-8aac-42f1-9f24-a1cc567f9a2a",
-            "name": "SALOME DAVME CARRASCO",
-            "rut": "",
-            "phone": "",
-            "email": "",
-            "address": "",
-            "inPrison": true,
-            "imputadoStatus": "imputado",
-            "imputadoModule": "",
-            "prisonModule": "",
-            "representative": {
-                "name": "",
-                "rut": "",
-                "phone": "",
-                "email": "",
-                "address": "",
-                "represents": "SALOME DAVME CARRASCO"
-            },
-            "createdAt": "2026-04-22T20:53:55.211Z",
-            "updatedAt": "2026-04-23T00:17:59.456Z"
-        },
-        {
-            "id": "a5cf70eb-1e85-47d4-8c12-17a1a258f0f7",
-            "name": "BAYRON ALEXANDER OYARCE LEAL",
-            "rut": "20.545.290-7",
-            "phone": "",
-            "email": "",
-            "address": "",
-            "inPrison": true,
-            "imputadoStatus": "imputado",
-            "imputadoModule": "",
-            "prisonModule": "",
-            "representative": {
-                "name": "",
-                "rut": "",
-                "phone": "",
-                "email": "",
-                "address": "",
-                "represents": "BAYRON ALEXANDER OYARCE LEAL"
-            },
-            "createdAt": "2026-04-22T20:53:55.211Z",
-            "updatedAt": "2026-04-23T00:17:59.456Z"
-        },
-        {
-            "id": "4890a575-3200-4c05-bff8-664304bb5d53",
-            "name": "JERITZON ALFREDO PEREZ MOLINA",
-            "rut": "",
-            "phone": "",
-            "email": "",
-            "address": "",
-            "inPrison": true,
-            "imputadoStatus": "imputado",
-            "imputadoModule": "",
-            "prisonModule": "",
-            "representative": {
-                "name": "",
-                "rut": "",
-                "phone": "",
-                "email": "",
-                "address": "",
-                "represents": "JERITZON ALFREDO PEREZ MOLINA"
-            },
-            "createdAt": "2026-04-22T20:53:55.211Z",
-            "updatedAt": "2026-04-23T00:17:59.456Z"
-        },
-        {
-            "id": "40cb9db5-5387-43d6-97ba-8596b6c35b1b",
-            "name": "NICOLAS ANDRES DIAZ GUERRERO",
-            "rut": "21.090.473-0",
-            "phone": "",
-            "email": "",
-            "address": "",
-            "inPrison": true,
-            "imputadoStatus": "imputado",
-            "imputadoModule": "",
-            "prisonModule": "",
-            "representative": {
-                "name": "",
-                "rut": "",
-                "phone": "",
-                "email": "",
-                "address": "",
-                "represents": "NICOLAS ANDRES DIAZ GUERRERO"
-            },
-            "createdAt": "2026-04-22T20:53:55.211Z",
-            "updatedAt": "2026-04-23T00:17:59.456Z"
-        },
-        {
-            "id": "65bd3754-a3a7-4468-847a-b6d7a7f55aad",
-            "name": "ANGELY PAOLA SALAZAR GUERRERO",
-            "rut": "16.438.072-6",
-            "phone": "",
-            "email": "",
-            "address": "",
-            "inPrison": true,
-            "imputadoStatus": "imputado",
-            "imputadoModule": "",
-            "prisonModule": "",
-            "representative": {
-                "name": "",
-                "rut": "",
-                "phone": "",
-                "email": "",
-                "address": "",
-                "represents": "ANGELY PAOLA SALAZAR GUERRERO"
-            },
-            "createdAt": "2026-04-22T20:53:55.211Z",
-            "updatedAt": "2026-04-23T00:17:59.456Z"
-        },
-        {
-            "id": "b349e15b-98d0-4a84-87cd-992b55baeabe",
-            "name": "RAUL DODDIS PERALTA",
-            "rut": "",
-            "phone": "",
-            "email": "",
-            "address": "",
-            "inPrison": true,
-            "imputadoStatus": "imputado",
-            "imputadoModule": "",
-            "prisonModule": "",
-            "representative": {
-                "name": "",
-                "rut": "",
-                "phone": "",
-                "email": "",
-                "address": "",
-                "represents": "RAUL DODDIS PERALTA"
-            },
-            "createdAt": "2026-04-22T20:53:55.211Z",
-            "updatedAt": "2026-04-23T00:17:59.456Z"
-        },
-        {
-            "id": "4b4c686f-9e2b-48d9-b032-b8feb39c4309",
-            "name": "RAFAEL ANGEL MACHADO NARANJO",
-            "rut": "28.219.948-3",
-            "phone": "",
-            "email": "",
-            "address": "",
-            "inPrison": true,
-            "imputadoStatus": "imputado",
-            "imputadoModule": "",
-            "prisonModule": "",
-            "representative": {
-                "name": "",
-                "rut": "",
-                "phone": "",
-                "email": "",
-                "address": "",
-                "represents": "RAFAEL ANGEL MACHADO NARANJO"
-            },
-            "createdAt": "2026-04-22T20:53:55.211Z",
-            "updatedAt": "2026-04-23T00:17:59.456Z"
-        },
-        {
-            "id": "4699398f-ece7-433e-b28a-e4e66bfbd942",
-            "name": "YEFERSON STIVEN CHACON VILLALOBOS",
-            "rut": "",
-            "phone": "",
-            "email": "",
-            "address": "",
-            "inPrison": true,
-            "imputadoStatus": "imputado",
-            "imputadoModule": "TALTAL",
-            "prisonModule": "TALTAL",
-            "representative": {
-                "name": "",
-                "rut": "",
-                "phone": "",
-                "email": "",
-                "address": "",
-                "represents": "YEFERSON STIVEN CHACON VILLALOBOS"
-            },
-            "createdAt": "2026-04-22T20:53:55.211Z",
-            "updatedAt": "2026-04-23T00:17:59.456Z"
-        },
-        {
-            "id": "b25b30ab-d991-41fa-8911-02be40fb04d4",
-            "name": "SCARLETT LISET CAUTÍN PERES",
-            "rut": "",
-            "phone": "",
-            "email": "",
-            "address": "",
-            "inPrison": true,
-            "imputadoStatus": "imputado",
-            "imputadoModule": "",
-            "prisonModule": "",
-            "representative": {
-                "name": "",
-                "rut": "",
-                "phone": "",
-                "email": "",
-                "address": "",
-                "represents": "SCARLETT LISET CAUTÍN PERES"
-            },
-            "createdAt": "2026-04-22T20:53:55.211Z",
-            "updatedAt": "2026-04-23T00:17:59.456Z"
-        },
-        {
-            "id": "16e41c8c-5b28-4269-905b-44ae4b4400de",
-            "name": "ALVARO GIMENEZ GONZALEZ",
-            "rut": "21.201.806-6",
-            "phone": "",
-            "email": "",
-            "address": "",
-            "inPrison": true,
-            "imputadoStatus": "imputado",
-            "imputadoModule": "",
-            "prisonModule": "",
-            "representative": {
-                "name": "",
-                "rut": "",
-                "phone": "",
-                "email": "",
-                "address": "",
-                "represents": "ALVARO GIMENEZ GONZALEZ"
-            },
-            "createdAt": "2026-04-22T20:53:55.211Z",
-            "updatedAt": "2026-04-23T00:17:59.456Z"
-        },
-        {
-            "id": "a91e882d-c7a4-4400-840e-d9e8d7a765b2",
-            "name": "MIGUEL AVENDAÑO MALDONADO",
-            "rut": "19.397.642-5",
-            "phone": "",
-            "email": "",
-            "address": "",
-            "inPrison": true,
-            "imputadoStatus": "imputado",
-            "imputadoModule": "",
-            "prisonModule": "",
-            "representative": {
-                "name": "",
-                "rut": "",
-                "phone": "",
-                "email": "",
-                "address": "",
-                "represents": "MIGUEL AVENDAÑO MALDONADO"
-            },
-            "createdAt": "2026-04-22T20:53:55.211Z",
-            "updatedAt": "2026-04-23T00:17:59.456Z"
-        },
-        {
-            "id": "f539cbb3-c214-4cab-80f2-bbd7aa49f085",
-            "name": "KATHERINE DAYANA RAMIREZ QUINTERO",
-            "rut": "",
-            "phone": "",
-            "email": "",
-            "address": "",
-            "inPrison": true,
-            "imputadoStatus": "imputado",
-            "imputadoModule": "",
-            "prisonModule": "",
-            "representative": {
-                "name": "",
-                "rut": "",
-                "phone": "",
-                "email": "",
-                "address": "",
-                "represents": "KATHERINE DAYANA RAMIREZ QUINTERO"
-            },
-            "createdAt": "2026-04-22T20:53:55.211Z",
-            "updatedAt": "2026-04-23T00:17:59.456Z"
-        },
-        {
-            "id": "e7f8e230-1b7a-4142-8381-9f8c9db39220",
-            "name": "EVELIN ANDREA GALLOSO NAVARRO",
-            "rut": "14.106.430-6",
-            "phone": "",
-            "email": "",
-            "address": "",
-            "inPrison": true,
-            "imputadoStatus": "imputado",
-            "imputadoModule": "",
-            "prisonModule": "",
-            "representative": {
-                "name": "",
-                "rut": "",
-                "phone": "",
-                "email": "",
-                "address": "",
-                "represents": "EVELIN ANDREA GALLOSO NAVARRO"
-            },
-            "createdAt": "2026-04-22T20:53:55.211Z",
-            "updatedAt": "2026-04-23T00:17:59.456Z"
-        },
-        {
-            "id": "0aa283d8-d44d-47b8-8286-4450922a07bb",
-            "name": "CARMEN MARISCAL CLAROS",
-            "rut": "",
-            "phone": "",
-            "email": "",
-            "address": "",
-            "inPrison": true,
-            "imputadoStatus": "imputado",
-            "imputadoModule": "",
-            "prisonModule": "",
-            "representative": {
-                "name": "",
-                "rut": "",
-                "phone": "",
-                "email": "",
-                "address": "",
-                "represents": "CARMEN MARISCAL CLAROS"
-            },
-            "createdAt": "2026-04-22T20:53:55.211Z",
-            "updatedAt": "2026-04-23T00:17:59.456Z"
-        },
-        {
-            "id": "f7873f71-af99-4698-aee3-54f599e48482",
-            "name": "CRISTIAN FERNANDO LOPEZ MAYO",
-            "rut": "26.050081-3",
-            "phone": "",
-            "email": "",
-            "address": "",
-            "inPrison": true,
-            "imputadoStatus": "imputado",
-            "imputadoModule": "",
-            "prisonModule": "",
-            "representative": {
-                "name": "",
-                "rut": "",
-                "phone": "",
-                "email": "",
-                "address": "",
-                "represents": "CRISTIAN FERNANDO LOPEZ MAYO"
-            },
-            "createdAt": "2026-04-22T20:53:55.211Z",
-            "updatedAt": "2026-04-23T00:17:59.456Z"
-        },
-        {
-            "id": "73e72562-c6fb-4f8c-ae57-711c34e9c508",
-            "name": "ESTHER RAMOS CRUZ",
-            "rut": "27.543.353-5",
-            "phone": "",
-            "email": "",
-            "address": "",
-            "inPrison": true,
-            "imputadoStatus": "imputado",
-            "imputadoModule": "",
-            "prisonModule": "",
-            "representative": {
-                "name": "",
-                "rut": "",
-                "phone": "",
-                "email": "",
-                "address": "",
-                "represents": "ESTHER RAMOS CRUZ"
-            },
-            "createdAt": "2026-04-22T20:53:55.211Z",
-            "updatedAt": "2026-04-23T00:17:59.456Z"
-        },
-        {
-            "id": "2a53cab8-41cf-4f08-9c43-149ae43c91c3",
-            "name": "NIBALDO ROJAS CASTILLO",
-            "rut": "",
-            "phone": "",
-            "email": "",
-            "address": "",
-            "inPrison": true,
-            "imputadoStatus": "imputado",
-            "imputadoModule": "",
-            "prisonModule": "",
-            "representative": {
-                "name": "",
-                "rut": "",
-                "phone": "",
-                "email": "",
-                "address": "",
-                "represents": "NIBALDO ROJAS CASTILLO"
-            },
-            "createdAt": "2026-04-22T20:53:55.211Z",
-            "updatedAt": "2026-04-23T00:17:59.456Z"
-        },
-        {
-            "id": "50dde4dc-af3c-4472-9ac5-cdf03c1588cf",
-            "name": "CRISTIAN ALEJANDRO CARDONA CHICAIZA",
-            "rut": "",
-            "phone": "",
-            "email": "",
-            "address": "",
-            "inPrison": true,
-            "imputadoStatus": "imputado",
-            "imputadoModule": "",
-            "prisonModule": "",
-            "representative": {
-                "name": "",
-                "rut": "",
-                "phone": "",
-                "email": "",
-                "address": "",
-                "represents": "CRISTIAN ALEJANDRO CARDONA CHICAIZA"
-            },
-            "createdAt": "2026-04-22T20:53:55.211Z",
-            "updatedAt": "2026-04-23T00:17:59.456Z"
-        },
-        {
-            "id": "33d20763-387d-48f1-8e05-82e2e08bfdd7",
-            "name": "BORIS WILSON JIMENEZ DONOSO",
-            "rut": "69.479.08-1",
-            "phone": "",
-            "email": "",
-            "address": "",
-            "inPrison": true,
-            "imputadoStatus": "imputado",
-            "imputadoModule": "",
-            "prisonModule": "",
-            "representative": {
-                "name": "",
-                "rut": "",
-                "phone": "",
-                "email": "",
-                "address": "",
-                "represents": "BORIS WILSON JIMENEZ DONOSO"
-            },
-            "createdAt": "2026-04-22T20:53:55.211Z",
-            "updatedAt": "2026-04-23T00:17:59.456Z"
-        },
-        {
-            "id": "50b3b59e-736d-41c0-a807-eeba27a89fa2",
-            "name": "MARCOS RONALDO CONTRERAS CARRILLO",
-            "rut": "22697616",
-            "phone": "",
-            "email": "",
-            "address": "",
-            "inPrison": true,
-            "imputadoStatus": "imputado",
-            "imputadoModule": "",
-            "prisonModule": "",
-            "representative": {
-                "name": "",
-                "rut": "",
-                "phone": "",
-                "email": "",
-                "address": "",
-                "represents": "MARCOS RONALDO CONTRERAS CARRILLO"
-            },
-            "createdAt": "2026-04-22T20:53:55.211Z",
-            "updatedAt": "2026-04-23T00:17:59.456Z"
-        },
-        {
-            "id": "9967ad38-c684-4472-b971-d9cef5581546",
-            "name": "MAO FRANCISCO RODRÍGUEZ VALVERDE",
-            "rut": "25.040.854-4",
-            "phone": "",
-            "email": "",
-            "address": "",
-            "inPrison": true,
-            "imputadoStatus": "imputado",
-            "imputadoModule": "",
-            "prisonModule": "",
-            "representative": {
-                "name": "",
-                "rut": "",
-                "phone": "",
-                "email": "",
-                "address": "",
-                "represents": "MAO FRANCISCO RODRÍGUEZ VALVERDE"
-            },
-            "createdAt": "2026-04-22T20:53:55.211Z",
-            "updatedAt": "2026-04-23T00:17:59.456Z"
-        },
-        {
-            "id": "c5f71373-3f17-44f3-a546-feeb17de9283",
-            "name": "HUGO VICENCIO PEÑA",
-            "rut": "18.790.211-8",
-            "phone": "",
-            "email": "",
-            "address": "",
-            "inPrison": true,
-            "imputadoStatus": "imputado",
-            "imputadoModule": "",
-            "prisonModule": "",
-            "representative": {
-                "name": "",
-                "rut": "",
-                "phone": "",
-                "email": "",
-                "address": "",
-                "represents": "HUGO VICENCIO PEÑA"
-            },
-            "createdAt": "2026-04-22T20:53:55.211Z",
-            "updatedAt": "2026-04-23T00:17:59.456Z"
-        },
-        {
-            "id": "bcc9e953-4b78-42c6-b91b-50f74451ca3e",
-            "name": "SEBASTIAN IGNACIO AGUIRRE PIÑONES",
-            "rut": "21.028.523-7",
-            "phone": "",
-            "email": "",
-            "address": "",
-            "inPrison": true,
-            "imputadoStatus": "imputado",
-            "imputadoModule": "",
-            "prisonModule": "",
-            "representative": {
-                "name": "",
-                "rut": "",
-                "phone": "",
-                "email": "",
-                "address": "",
-                "represents": "SEBASTIAN IGNACIO AGUIRRE PIÑONES"
-            },
-            "createdAt": "2026-04-22T20:53:55.211Z",
-            "updatedAt": "2026-04-23T00:17:59.456Z"
+            "updatedAt": "2026-04-20T21:33:03.764Z"
         }
     ],
     "bookings": [
         {
-            "id": "cac4f2c2-80ab-44fe-b7c1-4fa2c61b6bc0",
-            "clientId": "4daf4e7d-dfed-4a0f-a48a-ba40f23d3f1b",
-            "customer": "mauro1",
-            "rut": "",
+            "id": "4190f71c-75de-4a35-86d2-e4657680bf59",
+            "clientId": "bad301ac-be95-48b1-a1cc-c401bf29b449",
+            "customer": "BAYRON ALEXANDER OYARCE LEAL",
+            "rut": "20.545.290-7",
             "phone": "",
-            "email": "mauricio@mozar.cl",
-            "address": "dqwomqowf",
+            "email": "",
+            "address": "",
             "matter": "Visita a la Cárcel",
-            "prisonModule": "e21e1",
-            "inPrison": true,
-            "date": "2026-04-25",
-            "time": "20:02",
-            "assignedTo": "",
-            "hiredLawyer": true,
-            "notes": "wefwf",
-            "notificationsConsent": true,
-            "consentAt": "2026-04-23T00:01:16.192Z",
-            "prisonAttendance": "",
-            "status": "confirmada",
-            "createdAt": "2026-04-23T00:01:16.192Z",
-            "updatedAt": "2026-04-23T00:01:16.192Z",
-            "reminder24hSentAt": "",
-            "reminder1hSentAt": "",
-            "checkedInAt": "",
-            "imputadoStatus": "no_imputado",
-            "representative": null
-        },
-        {
-            "id": "4e0db1a3-e7af-494f-a839-4d60082e62e6",
-            "clientId": "55ad237f-d9f8-4e42-bdd2-3c818d11b11c",
-            "customer": "mauricio",
-            "rut": "12.121.212-1",
-            "phone": "+56937491899",
-            "email": "mauricio@mozar.cl",
-            "address": "safsafa",
-            "inPrison": false,
             "prisonModule": "",
-            "imputadoStatus": "no_imputado",
-            "representative": null,
-            "matter": "Penal",
-            "date": "2026-04-21",
-            "time": "23:02",
-            "assignedTo": "",
-            "hiredLawyer": true,
-            "notes": "ffq",
-            "notificationsConsent": true,
-            "consentAt": "2026-04-22T23:55:20.351Z",
-            "prisonAttendance": "",
-            "status": "nueva",
-            "createdAt": "2026-04-22T23:55:20.351Z",
-            "updatedAt": "2026-04-23T00:41:07.941Z",
-            "reminder24hSentAt": "",
-            "reminder1hSentAt": "",
-            "checkedInAt": ""
-        },
-        {
-            "id": "e77e230e-286d-47fe-b233-b8ad6b8632dd",
-            "clientId": "4daf4e7d-dfed-4a0f-a48a-ba40f23d3f1b",
-            "customer": "mauro1",
-            "rut": "",
-            "phone": "",
-            "email": "mauricio@mozar.cl",
-            "address": "dqwomqowf",
-            "matter": "Visita a la Cárcel",
-            "prisonModule": "e21e1",
             "inPrison": true,
             "date": "2026-04-21",
-            "time": "22:17",
-            "assignedTo": "CONSTANZA ROCÍO CLIMENT DEL RÍO",
-            "hiredLawyer": true,
-            "notes": "",
-            "notificationsConsent": true,
-            "consentAt": "2026-04-22T22:13:22.631Z",
-            "prisonAttendance": "",
-            "status": "confirmada",
-            "createdAt": "2026-04-22T22:13:22.631Z",
-            "updatedAt": "2026-04-23T00:27:21.560Z",
-            "reminder24hSentAt": "",
-            "reminder1hSentAt": "",
-            "checkedInAt": "",
-            "imputadoStatus": "no_imputado",
-            "representative": null
-        },
-        {
-            "id": "da47bc35-6f04-45a6-ac53-5c21f34c5c83",
-            "clientId": "55ad237f-d9f8-4e42-bdd2-3c818d11b11c",
-            "customer": "mauricio",
-            "rut": "12.121.212-1",
-            "phone": "+56937491899",
-            "email": "mauricio@mozar.cl",
-            "address": "safsafa",
-            "matter": "Visita a la Cárcel",
-            "prisonModule": "",
-            "inPrison": true,
-            "date": "2026-04-19",
-            "time": "17:34",
-            "assignedTo": "KSERRANOKSERRANO",
-            "hiredLawyer": true,
-            "notes": "qwdqd",
-            "notificationsConsent": true,
-            "consentAt": "2026-04-22T21:30:28.756Z",
-            "prisonAttendance": "",
-            "status": "confirmada",
-            "createdAt": "2026-04-22T21:30:28.756Z",
-            "updatedAt": "2026-04-22T21:30:28.756Z",
-            "reminder24hSentAt": "",
-            "reminder1hSentAt": "",
-            "checkedInAt": "",
-            "imputadoStatus": "no_imputado",
-            "representative": null
-        },
-        {
-            "id": "710fb759-9c2c-43ae-b968-b6804919b930",
-            "clientId": "55ad237f-d9f8-4e42-bdd2-3c818d11b11c",
-            "customer": "mauricio",
-            "rut": "12.121.212-1",
-            "phone": "+56937491899",
-            "email": "mauricio@mozar.cl",
-            "address": "safsafa",
-            "matter": "Visita a la Cárcel",
-            "prisonModule": "",
-            "inPrison": true,
-            "date": "2026-04-23",
-            "time": "17:33",
-            "assignedTo": "KSERRANOKSERRANO",
-            "hiredLawyer": true,
-            "notes": "fqwfqwf",
-            "notificationsConsent": true,
-            "consentAt": "2026-04-22T21:29:41.088Z",
-            "prisonAttendance": "",
-            "status": "confirmada",
-            "createdAt": "2026-04-22T21:29:41.088Z",
-            "updatedAt": "2026-04-22T21:31:08.380Z",
-            "reminder24hSentAt": "",
-            "reminder1hSentAt": "",
-            "checkedInAt": "",
-            "imputadoStatus": "no_imputado",
-            "representative": null
-        },
-        {
-            "id": "c375d20e-fadb-4d27-8bbe-7f241c5a20fa",
-            "clientId": "4daf4e7d-dfed-4a0f-a48a-ba40f23d3f1b",
-            "customer": "mauro1",
-            "rut": "",
-            "phone": "",
-            "email": "mauricio@mozar.cl",
-            "address": "dqwomqowf",
-            "inPrison": false,
-            "prisonModule": "",
-            "imputadoStatus": "no_imputado",
-            "representative": null,
-            "matter": "",
-            "date": "",
-            "time": "",
-            "assignedTo": "KSERRANOKSERRANO",
-            "hiredLawyer": true,
-            "notes": "",
-            "notificationsConsent": true,
-            "consentAt": "2026-04-22T21:29:01.863Z",
-            "prisonAttendance": "",
-            "status": "nueva",
-            "createdAt": "2026-04-22T21:29:01.863Z",
-            "updatedAt": "2026-04-22T21:29:01.863Z",
-            "reminder24hSentAt": "",
-            "reminder1hSentAt": "",
-            "checkedInAt": ""
-        },
-        {
-            "id": "e8142a1d-8a5c-4650-b3ab-311ad6475e64",
-            "clientId": "4daf4e7d-dfed-4a0f-a48a-ba40f23d3f1b",
-            "customer": "mauro1",
-            "rut": "",
-            "phone": "",
-            "email": "mauricio@mozar.cl",
-            "address": "dqwomqowf",
-            "inPrison": false,
-            "prisonModule": "",
-            "imputadoStatus": "no_imputado",
-            "representative": null,
-            "matter": "",
-            "date": "2026-04-26",
-            "time": "17:31",
-            "assignedTo": "KSERRANOKSERRANO",
+            "time": "09:30",
+            "assignedTo": "SARA BERNARDA TAPIA GONZÁLEZ",
             "hiredLawyer": true,
             "notes": "",
             "notificationsConsent": false,
             "consentAt": "",
             "prisonAttendance": "",
-            "status": "nueva",
-            "createdAt": "2026-04-22T21:29:00.145Z",
-            "updatedAt": "2026-04-22T21:29:00.145Z",
+            "status": "confirmada",
+            "createdAt": "2026-04-20T21:41:16.143Z",
+            "updatedAt": "2026-04-20T21:41:16.143Z",
             "reminder24hSentAt": "",
             "reminder1hSentAt": "",
-            "checkedInAt": ""
-        },
-        {
-            "id": "3301aa13-d59d-4172-8393-0db957c4a888",
-            "clientId": "4daf4e7d-dfed-4a0f-a48a-ba40f23d3f1b",
-            "customer": "mauro1",
-            "rut": "",
-            "phone": "",
-            "email": "mauricio@mozar.cl",
-            "address": "dqwomqowf",
-            "inPrison": false,
-            "prisonModule": "",
+            "checkedInAt": "",
             "imputadoStatus": "no_imputado",
-            "representative": null,
-            "matter": "",
-            "date": "",
-            "time": "",
-            "assignedTo": "KSERRANOKSERRANO",
-            "hiredLawyer": true,
-            "notes": "",
-            "notificationsConsent": true,
-            "consentAt": "2026-04-22T21:28:54.140Z",
-            "prisonAttendance": "",
-            "status": "nueva",
-            "createdAt": "2026-04-22T21:28:54.140Z",
-            "updatedAt": "2026-04-22T21:28:54.140Z",
-            "reminder24hSentAt": "",
-            "reminder1hSentAt": "",
-            "checkedInAt": ""
+            "representative": null
         },
         {
-            "id": "b125b134-05e4-4804-821d-48392625e549",
-            "clientId": "55ad237f-d9f8-4e42-bdd2-3c818d11b11c",
-            "customer": "mauricio",
-            "rut": "12.121.212-1",
-            "phone": "+56937491899",
-            "email": "mauricio@mozar.cl",
-            "address": "safsafa",
+            "id": "71923e19-da90-4ce5-9f76-d8b24c520218",
+            "clientId": "4a09d4ad-5f1d-48ba-b4b9-5ce7428ec111",
+            "customer": "kevin paredes2",
+            "rut": "17.892.246-7",
+            "phone": "+56930962782",
+            "email": "kepa.vejar@gmail.com",
+            "address": "salar gandre 121",
             "inPrison": false,
             "prisonModule": "",
             "imputadoStatus": "no_imputado",
             "representative": null,
             "matter": "Familia",
-            "date": "2026-04-17",
-            "time": "14:12",
-            "assignedTo": "STAPIA",
-            "hiredLawyer": false,
-            "notes": "wqfqw",
+            "date": "2026-04-21",
+            "time": "10:33",
+            "assignedTo": "CONSTANZA ROCÍO CLIMENT DEL RÍO",
+            "hiredLawyer": true,
+            "notes": "",
             "notificationsConsent": true,
-            "consentAt": "2026-04-22T21:00:48.135Z",
+            "consentAt": "2026-04-20T21:33:58.460Z",
             "prisonAttendance": "",
-            "status": "nueva",
-            "createdAt": "2026-04-22T21:00:48.135Z",
-            "updatedAt": "2026-04-22T23:59:54.284Z",
-            "reminder24hSentAt": "",
+            "status": "atendida",
+            "createdAt": "2026-04-20T21:33:58.460Z",
+            "updatedAt": "2026-04-20T21:33:58.460Z",
+            "reminder24hSentAt": "2026-04-20T21:33:59.369Z",
             "reminder1hSentAt": "",
             "checkedInAt": ""
         },
@@ -3129,7 +1147,7 @@
             "checkedInAt": "",
             "imputadoStatus": "no_imputado",
             "representative": null,
-            "updatedAt": "2026-04-22T23:57:22.657Z"
+            "updatedAt": "2026-04-14T16:40:34.402Z"
         },
         {
             "id": "5f9573e7-b8ae-4ce1-905e-84891321035c",
@@ -3142,7 +1160,7 @@
             "matter": "Visita a la Cárcel",
             "prisonModule": "",
             "inPrison": true,
-            "date": "2026-04-09",
+            "date": "2026-04-24",
             "time": "17:20",
             "assignedTo": "SARA BERNARDA TAPIA GONZÁLEZ",
             "hiredLawyer": true,
@@ -3152,7 +1170,7 @@
             "prisonAttendance": "",
             "status": "confirmada",
             "createdAt": "2026-04-15T01:17:19.559Z",
-            "updatedAt": "2026-04-23T00:41:25.930Z",
+            "updatedAt": "2026-04-23T16:02:41.976Z",
             "reminder24hSentAt": "",
             "reminder1hSentAt": "",
             "checkedInAt": ""
@@ -3168,7 +1186,7 @@
             "matter": "Visita a la Cárcel",
             "prisonModule": "",
             "inPrison": true,
-            "date": "2026-04-22",
+            "date": "2026-04-16",
             "time": "23:18",
             "assignedTo": "SARA BERNARDA TAPIA GONZÁLEZ",
             "hiredLawyer": true,
@@ -3178,12 +1196,11 @@
             "prisonAttendance": "",
             "status": "confirmada",
             "createdAt": "2026-04-15T01:16:43.440Z",
-            "updatedAt": "2026-04-22T21:30:52.705Z",
-            "reminder24hSentAt": "2026-04-22T21:30:56.708Z",
+            "updatedAt": "2026-04-15T01:16:43.440Z",
+            "reminder24hSentAt": "",
             "reminder1hSentAt": "",
             "checkedInAt": "",
-            "imputadoStatus": "no_imputado",
-            "representative": null
+            "gendarmeriaNotifiedAt": "2026-04-20T21:27:20.922Z"
         },
         {
             "id": "ca98a052-4174-4514-b8fc-8b3c08791a5e",
@@ -3314,19 +1331,45 @@
             "email": "daracena@tacam.cl",
             "phone": "",
             "photo": "assets/logo-color.svg"
+        },
+        {
+            "id": "52df6a58-489c-4378-9f77-c99633363927",
+            "name": "ASISTENTE",
+            "specialty": "",
+            "phone": "",
+            "email": "asistente@tacam.cl",
+            "rut": "",
+            "photo": "assets/logo-color.svg"
+        },
+        {
+            "id": "e83dd58f-aa1c-445c-8a38-c20270ab0055",
+            "name": "ESTUDIOJURIDICO",
+            "specialty": "",
+            "phone": "",
+            "email": "estudiojuridico@tacam.cl",
+            "rut": "",
+            "photo": "assets/logo-color.svg"
+        },
+        {
+            "id": "a87f2a98-9fcc-43a2-9935-6c7e8a045046",
+            "name": "ADMINISTRACION",
+            "specialty": "",
+            "phone": "",
+            "email": "administracion@tacam.cl",
+            "rut": "",
+            "photo": "assets/logo-color.svg"
         }
     ],
     "profiles": [
         {
-            "id": "b9dd238c-7400-4691-96ee-de1a11626b6c",
-            "name": "SARA BERNARDA TAPIA GONZÁLEZ",
+            "id": "a536800a-b232-42a9-a971-23568639be30",
+            "name": "STAPIA",
             "username": "stapia",
             "password": "tacam123",
             "role": "Abogada",
             "email": "stapia@tacam.cl",
             "phone": "",
             "specialty": "",
-            "rut": "",
             "permissions": [
                 "Visitas",
                 "Imputados",
@@ -3334,15 +1377,14 @@
             ]
         },
         {
-            "id": "f79b3a97-ddec-425c-a2b2-de304fedd6ef",
-            "name": "VALENTINA BELEN REICHERT GODOY",
+            "id": "33e16166-91a1-436d-b20b-dd7e02b96872",
+            "name": "VREICHERT",
             "username": "vreichert",
             "password": "tacam123",
             "role": "Abogada",
             "email": "vreichert@tacam.cl",
             "phone": "",
             "specialty": "",
-            "rut": "",
             "permissions": [
                 "Visitas",
                 "Imputados",
@@ -3350,15 +1392,14 @@
             ]
         },
         {
-            "id": "babe2376-6e92-4624-bd6e-58856f685ed4",
-            "name": "CONSTANZA ROCÍO CLIMENT DEL RÍO",
+            "id": "614a6cc9-84b0-488f-804e-fd40f796fa5f",
+            "name": "CCLIMENT",
             "username": "ccliment",
             "password": "tacam123",
             "role": "Abogada",
             "email": "ccliment@tacam.cl",
             "phone": "",
             "specialty": "",
-            "rut": "",
             "permissions": [
                 "Visitas",
                 "Imputados",
@@ -3366,31 +1407,14 @@
             ]
         },
         {
-            "id": "850f98ba-9d9d-40c5-bdc2-a20c2ea0f298",
-            "name": "KATHERINE SERRANO MARREY",
-            "username": "kserrano",
-            "password": "tacam123",
-            "role": "Abogada",
-            "email": "kserrano@tacam.cl",
-            "phone": "",
-            "specialty": "",
-            "rut": "",
-            "permissions": [
-                "Visitas",
-                "Imputados",
-                "Editar contactos"
-            ]
-        },
-        {
-            "id": "0dc80b6a-3084-4519-9d97-50d98c32b73f",
-            "name": "DIANDRA ARACENA MORA",
+            "id": "1bfb1b42-6794-4b22-9a76-c3ebf5d40ed7",
+            "name": "DARACENA",
             "username": "daracena",
             "password": "tacam123",
             "role": "Abogada",
             "email": "daracena@tacam.cl",
             "phone": "",
             "specialty": "",
-            "rut": "",
             "permissions": [
                 "Visitas",
                 "Imputados",
@@ -3398,7 +1422,7 @@
             ]
         },
         {
-            "id": "81c4c8c0-ab45-4179-8948-7c95b2502c3b",
+            "id": "0f60da8a-00bb-416f-9af1-5fb89b43ca7f",
             "name": "Administrador TACAM",
             "username": "admin",
             "password": "admin",
@@ -3415,7 +1439,7 @@
             ]
         },
         {
-            "id": "37ff9c75-ea52-4d04-9e9f-13025cab8c8f",
+            "id": "d5313b97-786d-4687-a9f9-648e49c8454c",
             "name": "Administrador TACAM",
             "username": "admin",
             "password": "admin",
@@ -3432,20 +1456,376 @@
             ]
         },
         {
-            "id": "f2566fa9-6c07-486e-b97b-a452a54b0b04",
-            "name": "Administrador TACAM",
-            "username": "admin",
-            "password": "admin",
-            "role": "Admin",
-            "email": "admin@tacam.cl",
+            "id": "5d671368-8215-4560-a8d3-ccaeb0c2f86e",
+            "name": "ADMINISTRACION",
+            "username": "administracion",
+            "password": "tacam123",
+            "role": "Abogada",
+            "email": "administracion@tacam.cl",
             "phone": "",
             "specialty": "",
-            "rut": "",
             "permissions": [
-                "Reservas",
-                "Agenda",
-                "Abogadas",
-                "Estadísticas"
+                "Visitas",
+                "Imputados",
+                "Editar contactos"
+            ]
+        },
+        {
+            "id": "3e923990-c180-481d-8e4a-48a5f926e66f",
+            "name": "ESTUDIOJURIDICO",
+            "username": "estudiojuridico",
+            "password": "tacam123",
+            "role": "Abogada",
+            "email": "estudiojuridico@tacam.cl",
+            "phone": "",
+            "specialty": "",
+            "permissions": [
+                "Visitas",
+                "Imputados",
+                "Editar contactos"
+            ]
+        },
+        {
+            "id": "f429225a-73cf-4f46-a5dd-8d7245345b1e",
+            "name": "ASISTENTE",
+            "username": "asistente",
+            "password": "tacam123",
+            "role": "Abogada",
+            "email": "asistente@tacam.cl",
+            "phone": "",
+            "specialty": "",
+            "permissions": [
+                "Visitas",
+                "Imputados",
+                "Editar contactos"
+            ]
+        },
+        {
+            "id": "cd2a8624-38ed-475a-a45c-7a427fb8838e",
+            "name": "ADMINISTRACION",
+            "username": "administracion",
+            "password": "tacam123",
+            "role": "Abogada",
+            "email": "administracion@tacam.cl",
+            "phone": "",
+            "specialty": "",
+            "permissions": [
+                "Visitas",
+                "Imputados",
+                "Editar contactos"
+            ]
+        },
+        {
+            "id": "7f9b81d6-c697-4c3b-ae70-fc15e8211712",
+            "name": "ESTUDIOJURIDICO",
+            "username": "estudiojuridico",
+            "password": "tacam123",
+            "role": "Abogada",
+            "email": "estudiojuridico@tacam.cl",
+            "phone": "",
+            "specialty": "",
+            "permissions": [
+                "Visitas",
+                "Imputados",
+                "Editar contactos"
+            ]
+        },
+        {
+            "id": "dcc35b7b-ff70-4b01-9b01-a4108cffb151",
+            "name": "ASISTENTE",
+            "username": "asistente",
+            "password": "tacam123",
+            "role": "Abogada",
+            "email": "asistente@tacam.cl",
+            "phone": "",
+            "specialty": "",
+            "permissions": [
+                "Visitas",
+                "Imputados",
+                "Editar contactos"
+            ]
+        },
+        {
+            "id": "0288a02f-40b9-47cc-921e-6c3174f0fa4b",
+            "name": "CCLIMENT",
+            "username": "ccliment",
+            "password": "tacam123",
+            "role": "Abogada",
+            "email": "ccliment@tacam.cl",
+            "phone": "",
+            "specialty": "",
+            "permissions": [
+                "Visitas",
+                "Imputados",
+                "Editar contactos"
+            ]
+        },
+        {
+            "id": "aa018392-b223-46a4-89be-3a0b79dfeb29",
+            "name": "VREICHERT",
+            "username": "vreichert",
+            "password": "tacam123",
+            "role": "Abogada",
+            "email": "vreichert@tacam.cl",
+            "phone": "",
+            "specialty": "",
+            "permissions": [
+                "Visitas",
+                "Imputados",
+                "Editar contactos"
+            ]
+        },
+        {
+            "id": "d0f68d24-146c-46a7-ba62-003877ca8caf",
+            "name": "STAPIA",
+            "username": "stapia",
+            "password": "tacam123",
+            "role": "Abogada",
+            "email": "stapia@tacam.cl",
+            "phone": "",
+            "specialty": "",
+            "permissions": [
+                "Visitas",
+                "Imputados",
+                "Editar contactos"
+            ]
+        },
+        {
+            "id": "a458f5ba-333c-4dd3-a228-fee0e07aa031",
+            "name": "DARACENA",
+            "username": "daracena",
+            "password": "tacam123",
+            "role": "Abogada",
+            "email": "daracena@tacam.cl",
+            "phone": "",
+            "specialty": "",
+            "permissions": [
+                "Visitas",
+                "Imputados",
+                "Editar contactos"
+            ]
+        },
+        {
+            "id": "263c292c-26a0-4a6b-b595-9dd00c940c3c",
+            "name": "ADMINISTRACION",
+            "username": "administracion",
+            "password": "tacam123",
+            "role": "Abogada",
+            "email": "administracion@tacam.cl",
+            "phone": "",
+            "specialty": "",
+            "permissions": [
+                "Visitas",
+                "Imputados",
+                "Editar contactos"
+            ]
+        },
+        {
+            "id": "4b213879-5a48-470b-9cb5-a945aa42eb22",
+            "name": "ESTUDIOJURIDICO",
+            "username": "estudiojuridico",
+            "password": "tacam123",
+            "role": "Abogada",
+            "email": "estudiojuridico@tacam.cl",
+            "phone": "",
+            "specialty": "",
+            "permissions": [
+                "Visitas",
+                "Imputados",
+                "Editar contactos"
+            ]
+        },
+        {
+            "id": "0ab6302d-84c1-41d8-9937-9cedf0910b2e",
+            "name": "ASISTENTE",
+            "username": "asistente",
+            "password": "tacam123",
+            "role": "Abogada",
+            "email": "asistente@tacam.cl",
+            "phone": "",
+            "specialty": "",
+            "permissions": [
+                "Visitas",
+                "Imputados",
+                "Editar contactos"
+            ]
+        },
+        {
+            "id": "d8d67d64-7d99-4fca-a02d-137e3f14a1e6",
+            "name": "CCLIMENT",
+            "username": "ccliment",
+            "password": "tacam123",
+            "role": "Abogada",
+            "email": "ccliment@tacam.cl",
+            "phone": "",
+            "specialty": "",
+            "permissions": [
+                "Visitas",
+                "Imputados",
+                "Editar contactos"
+            ]
+        },
+        {
+            "id": "c19ba2e6-cc84-4ad9-9007-4e253dd655f6",
+            "name": "VREICHERT",
+            "username": "vreichert",
+            "password": "tacam123",
+            "role": "Abogada",
+            "email": "vreichert@tacam.cl",
+            "phone": "",
+            "specialty": "",
+            "permissions": [
+                "Visitas",
+                "Imputados",
+                "Editar contactos"
+            ]
+        },
+        {
+            "id": "ecaf6502-5e72-4a2e-8c96-305f21b78404",
+            "name": "STAPIA",
+            "username": "stapia",
+            "password": "tacam123",
+            "role": "Abogada",
+            "email": "stapia@tacam.cl",
+            "phone": "",
+            "specialty": "",
+            "permissions": [
+                "Visitas",
+                "Imputados",
+                "Editar contactos"
+            ]
+        },
+        {
+            "id": "27de94ba-7af4-462c-a339-9717505f0f36",
+            "name": "DARACENA",
+            "username": "daracena",
+            "password": "tacam123",
+            "role": "Abogada",
+            "email": "daracena@tacam.cl",
+            "phone": "",
+            "specialty": "",
+            "permissions": [
+                "Visitas",
+                "Imputados",
+                "Editar contactos"
+            ]
+        },
+        {
+            "id": "171f5045-d07e-41b5-b99e-1d02160a05df",
+            "name": "ADMINISTRACION",
+            "username": "administracion",
+            "password": "tacam123",
+            "role": "Abogada",
+            "email": "administracion@tacam.cl",
+            "phone": "",
+            "specialty": "",
+            "permissions": [
+                "Visitas",
+                "Imputados",
+                "Editar contactos"
+            ]
+        },
+        {
+            "id": "805cb8ed-bbbf-4c6c-a9cc-e53f9cfab9c1",
+            "name": "ESTUDIOJURIDICO",
+            "username": "estudiojuridico",
+            "password": "tacam123",
+            "role": "Abogada",
+            "email": "estudiojuridico@tacam.cl",
+            "phone": "",
+            "specialty": "",
+            "permissions": [
+                "Visitas",
+                "Imputados",
+                "Editar contactos"
+            ]
+        },
+        {
+            "id": "c1028a42-755c-4a89-a76d-81373c59b68e",
+            "name": "ASISTENTE",
+            "username": "asistente",
+            "password": "tacam123",
+            "role": "Abogada",
+            "email": "asistente@tacam.cl",
+            "phone": "",
+            "specialty": "",
+            "permissions": [
+                "Visitas",
+                "Imputados",
+                "Editar contactos"
+            ]
+        },
+        {
+            "id": "9c4ff05f-ac8b-4ee4-a3cb-4ac5b3b4d5eb",
+            "name": "CCLIMENT",
+            "username": "ccliment",
+            "password": "tacam123",
+            "role": "Abogada",
+            "email": "ccliment@tacam.cl",
+            "phone": "",
+            "specialty": "",
+            "permissions": [
+                "Visitas",
+                "Imputados",
+                "Editar contactos"
+            ]
+        },
+        {
+            "id": "511cbb4b-38c0-4867-a734-31068ca32d6b",
+            "name": "VREICHERT",
+            "username": "vreichert",
+            "password": "tacam123",
+            "role": "Abogada",
+            "email": "vreichert@tacam.cl",
+            "phone": "",
+            "specialty": "",
+            "permissions": [
+                "Visitas",
+                "Imputados",
+                "Editar contactos"
+            ]
+        },
+        {
+            "id": "b7e3a465-cfa6-44e4-8f1d-d81b71f518d6",
+            "name": "STAPIA",
+            "username": "stapia",
+            "password": "tacam123",
+            "role": "Abogada",
+            "email": "stapia@tacam.cl",
+            "phone": "",
+            "specialty": "",
+            "permissions": [
+                "Visitas",
+                "Imputados",
+                "Editar contactos"
+            ]
+        },
+        {
+            "id": "08dd4829-4de8-499b-9da4-01f653083fc9",
+            "name": "DARACENA",
+            "username": "daracena",
+            "password": "tacam123",
+            "role": "Abogada",
+            "email": "daracena@tacam.cl",
+            "phone": "",
+            "specialty": "",
+            "permissions": [
+                "Visitas",
+                "Imputados",
+                "Editar contactos"
+            ]
+        },
+        {
+            "id": "3c204329-affb-4b41-a8fd-f2d0cdf75f66",
+            "name": "DARACENA",
+            "username": "daracena",
+            "password": "tacam123",
+            "role": "Abogada",
+            "email": "daracena@tacam.cl",
+            "permissions": [
+                "Visitas",
+                "Imputados",
+                "Editar contactos"
             ]
         },
         {
@@ -3485,104 +1865,6 @@
                 "Visitas",
                 "Imputados",
                 "Editar contactos"
-            ]
-        },
-        {
-            "id": "3c204329-affb-4b41-a8fd-f2d0cdf75f66",
-            "name": "DARACENA",
-            "username": "daracena",
-            "password": "tacam123",
-            "role": "Abogada",
-            "email": "daracena@tacam.cl",
-            "permissions": [
-                "Visitas",
-                "Imputados",
-                "Editar contactos"
-            ]
-        },
-        {
-            "id": "4074c92f-7767-4313-aa27-011d2d9f5e4e",
-            "name": "Administrador TACAM",
-            "username": "admin",
-            "password": "admin",
-            "role": "Admin",
-            "email": "admin@tacam.cl",
-            "phone": "",
-            "specialty": "",
-            "rut": "",
-            "permissions": [
-                "Reservas",
-                "Agenda",
-                "Abogadas",
-                "Estadísticas"
-            ]
-        },
-        {
-            "id": "951af738-b9b3-47c1-aa51-e0483430363f",
-            "name": "Administrador TACAM",
-            "username": "admin",
-            "password": "admin",
-            "role": "Admin",
-            "email": "admin@tacam.cl",
-            "phone": "",
-            "specialty": "",
-            "rut": "",
-            "permissions": [
-                "Reservas",
-                "Agenda",
-                "Abogadas",
-                "Estadísticas"
-            ]
-        },
-        {
-            "id": "d84a3c9e-8e2e-4233-927c-e82f88c0df54",
-            "name": "Administrador TACAM",
-            "username": "admin",
-            "password": "admin",
-            "role": "Admin",
-            "email": "admin@tacam.cl",
-            "phone": "",
-            "specialty": "",
-            "rut": "",
-            "permissions": [
-                "Reservas",
-                "Agenda",
-                "Abogadas",
-                "Estadísticas"
-            ]
-        },
-        {
-            "id": "599e83cb-329f-409e-85ab-59e71d431367",
-            "name": "Administrador TACAM",
-            "username": "admin",
-            "password": "admin",
-            "role": "Admin",
-            "email": "admin@tacam.cl",
-            "phone": "",
-            "specialty": "",
-            "rut": "",
-            "permissions": [
-                "Reservas",
-                "Agenda",
-                "Abogadas",
-                "Estadísticas"
-            ]
-        },
-        {
-            "id": "ecd1a007-9cbd-46d0-94cc-a0226d0255e8",
-            "name": "Administrador TACAM",
-            "username": "admin",
-            "password": "admin",
-            "role": "Admin",
-            "email": "admin@tacam.cl",
-            "phone": "",
-            "specialty": "",
-            "rut": "",
-            "permissions": [
-                "Reservas",
-                "Agenda",
-                "Abogadas",
-                "Estadísticas"
             ]
         },
         {
@@ -3936,5 +2218,5 @@
             ]
         }
     ],
-    "updatedAt": "2026-04-23T00:42:33+00:00"
+    "updatedAt": "2026-04-23T16:07:01+00:00"
 }
